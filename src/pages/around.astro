@@ -1,10 +1,14 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
+import OnsenClosure from '@/components/OnsenClosure.astro';
 import { nearbySpots } from '@/data/site';
 ---
 <BaseLayout title="周辺観光・道の駅・たっぷの湯" description="しのつ公園周辺のおすすめ観光スポット。隣接する「道の駅 しんしのつ」や温泉「たっぷの湯」、天文台、グルメ・ランチ情報をご案内。" image="/images/shinotsu-sky.webp">
   <PageHero eyebrow="AROUND SHINOTSU" title="湖畔から、空知の風景へ。" description="公園に隣接する温泉と道の駅、村内の天文台、少し足を伸ばして自然・花・ワインへ。移動を詰め込みすぎず、テーマをひとつ選ぶのがおすすめです。" image="/images/shinotsu-sky.webp" imageAlt="新篠津村の広い青空" />
+  <section class="container-shell">
+    <OnsenClosure />
+  </section>
   <section class="section-space container-shell">
     <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
       {nearbySpots.map((spot, i) => (

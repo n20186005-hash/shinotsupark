@@ -2,10 +2,14 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import Icon from '@/components/Icon.astro';
+import OnsenClosure from '@/components/OnsenClosure.astro';
 import { transportGuides, visitorServices, site } from '@/data/site';
 ---
-<BaseLayout title="アクセス・無料駐車場情報" description="しのつ公園（新篠津村）へのアクセス方法。札幌から車で約50分、無料駐車場完備。バスでの行き方、周辺地図、Googleマップも掲載。" image="/images/shinotsu-tower.webp">
-  <PageHero eyebrow="ACCESS" title="旅は、道の選び方から。" description="札幌から車で約50分。空港・公共交通・タクシー・車、それぞれの行き方と、現地の施設の概要をまとめました。特に冬の道路とバスの時刻は、出発前にご確認を。" image="/images/shinotsu-tower.webp" imageAlt="しのつ公園のランドマークと空" />
+<BaseLayout title="しのつ公園のアクセス・駐車場｜札幌からの行き方とバス案内" description="しのつ公園へのアクセスを詳しく案内。札幌・新千歳空港からの車での行き方、公共交通機関、駐車場、地図、冬季の交通注意点を紹介します。" image="/images/shinotsu-tower.webp">
+  <PageHero eyebrow="ACCESS" title="しのつ公園へのアクセスと駐車場" description="札幌から車で約50分。空港・公共交通・タクシー・車、それぞれの行き方と、現地の施設の概要をまとめました。特に冬の道路とバスの時刻は、出発前にご確認を。" image="/images/shinotsu-tower.webp" imageAlt="しのつ公園のランドマークと空" />
+  <section class="container-shell">
+    <OnsenClosure />
+  </section>
 
   <section class="section-space container-shell">
     <span class="eyebrow">HOW TO GET THERE</span><h2 class="display-title mt-5 text-4xl md:text-5xl">詳しい交通案内</h2>
@@ -37,7 +41,8 @@ import { transportGuides, visitorServices, site } from '@/data/site';
           <div class="grid grid-cols-[6rem_1fr] gap-4 py-4"><dt class="font-bold">所在地</dt><dd>{site.address}</dd></div>
           <div class="grid grid-cols-[6rem_1fr] gap-4 py-4"><dt class="font-bold">座標</dt><dd>43.213277, 141.6447268</dd></div>
           <div class="grid grid-cols-[6rem_1fr] gap-4 py-4"><dt class="font-bold">駐車場</dt><dd>道の駅・温泉周辺 約100台、無料</dd></div>
-          <div class="grid grid-cols-[6rem_1fr] gap-4 py-4"><dt class="font-bold">問合せ</dt><dd>しんしのつ温泉 たっぷの湯　{site.phone}</dd></div>
+          <div class="grid grid-cols-[6rem_1fr] gap-4 py-4"><dt class="font-bold">電話</dt><dd>しのつ公園（新篠津村）　{site.phone}</dd></div>
+          <div class="grid grid-cols-[6rem_1fr] gap-4 py-4"><dt class="font-bold">温泉</dt><dd>しんしのつ温泉 たっぷの湯（{site.onsenPhone}）は大規模改修のため休館中</dd></div>
         </dl>
         <a href={site.mapUrl} target="_blank" rel="noopener noreferrer" class="btn-primary mt-7">Google マップで開く <Icon name="map" class="h-4 w-4" /></a>
       </div>

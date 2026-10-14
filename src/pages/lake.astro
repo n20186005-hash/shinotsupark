@@ -1,0 +1,146 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import Icon from '@/components/Icon.astro';
+import { site } from '@/data/site';
+
+const lakeFaq = [
+  { q: 'しのつ湖（篠津湖）はどこにありますか？', a: '北海道石狩郡新篠津村の「しのつ公園」に隣接する自然湖です。別名で「篠津湖（しのつこ）」「新篠津湖」とも呼ばれることがあります。札幌から車で約50分です。' },
+  { q: 'ワカサギ釣りはいつできますか？', a: '冬の時期、しのつ湖の氷上でワカサギ釣りが楽しめます。営業・予約条件や開催時期は年によって変わるため、訪問前に各施設や村の公式情報で最新状況をご確認ください。' },
+  { q: '湖畔を散歩できますか？', a: 'しのつ公園の湖畔沿いの散歩道から、しのつ湖の水面と大きな空をゆっくり眺められます。季節ごとに表情が変わり、朝焼けや夕景の撮影にもおすすめです。' },
+  { q: 'アクセス・駐車場は？', a: 'しのつ公園・道の駅周辺に、約100台の無料駐車場があります。詳しい行き方は「アクセス」ページをご覧ください。' },
+  { q: '温泉はありますか？', a: '公園に隣接する「しんしのつ温泉 たっぷの湯」がありますが、2026年9月30日から2027年12月31日まで大規模改修工事のため休館中です。営業状況は公式サイトでご確認ください。' },
+];
+
+const breadcrumbJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'ホーム', item: new URL('/', Astro.site ?? Astro.url.origin).href },
+    { '@type': 'ListItem', position: 2, name: 'しのつ湖', item: new URL('/lake/', Astro.site ?? Astro.url.origin).href },
+  ],
+};
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: lakeFaq.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
+};
+---
+<BaseLayout title="しのつ湖（篠津湖）観光ガイド｜釣り・湖畔散歩・アクセス" description="北海道新篠津村のしのつ湖を紹介。湖畔の風景、ワカサギ釣り、季節ごとの楽しみ方、アクセスや周辺施設を案内する非公式ガイドです。" image="/images/shinotsu-bridge.webp" extraJsonLd={[breadcrumbJsonLd, faqJsonLd]}>
+  <PageHero eyebrow="SHINOTSU LAKE" title="しのつ湖（篠津湖）を歩く" description="新篠津村に広がる自然湖。湖畔の散歩、朝焼けと夕景、そして冬のワカサギ釣り。しのつ公園の目の前で、空と水が出会う風景をゆっくり楽しめます。" image="/images/shinotsu-bridge.webp" imageAlt="しのつ湖としのつ公園の風景" />
+
+  <section class="section-space container-shell">
+    <div class="grid gap-12 lg:grid-cols-[.8fr_1.2fr]">
+      <div><span class="eyebrow">ABOUT THE LAKE</span><h2 class="display-title mt-5 text-4xl md:text-5xl">しのつ湖（篠津湖）について</h2></div>
+      <div class="space-y-6 text-base leading-9 text-[var(--ink-soft)]">
+        <p>しのつ湖（篠津湖 / 新篠津湖）は、北海道石狩郡新篠津村にある自然湖です。しのつ公園の目の前に広がり、湖と田園、湿地が隣り合うゆったりとした風景が特徴です。</p>
+        <p>暖かい季節は湖畔の散歩や写真撮影、冬は氷上のワカサギ釣りと、季節ごとに表情が変わります。村の近くにはラムサール条約に登録された湿地もあり、渡り鳥の飛来で知られます。</p>
+        <nav aria-label="パンくずリスト" class="inline-flex flex-wrap items-center gap-2 rounded-full border border-[var(--line)] bg-white/55 px-4 py-2 text-xs font-semibold text-[var(--ink-soft)]">
+          <span>しのつ湖</span><span aria-hidden="true">→</span><span>新篠津村</span><span aria-hidden="true">→</span><span>北海道</span><span aria-hidden="true">→</span><span>日本</span>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-y border-[var(--line)] bg-white/30">
+    <div class="container-shell section-space">
+      <span class="eyebrow">LAKESIDE WALK</span><h2 class="display-title mt-5 text-4xl md:text-5xl">湖畔の散歩と、光の時間</h2>
+      <div class="mt-8 grid gap-12 lg:grid-cols-2">
+        <div class="space-y-6 text-base leading-9 text-[var(--ink-soft)]">
+          <p>しのつ公園の湖畔沿いの散歩道からは、しのつ湖の広い水面と北海道の大きな空を一望できます。風がやわらかい朝や、夕方の逆光の中を歩くのがおすすめです。</p>
+          <p>春は雪解けの光、夏は芝生と青空、秋は紅葉が湖面に映り、冬は雪と氷の静けさ。訪れるたびに違う顔を見せるのが、この土地の魅力です。</p>
+        </div>
+        <div class="photo-frame aspect-[4/3]"><img src="/images/shinotsu-overview.webp" alt="しのつ湖と湖畔の広がり" loading="lazy" width="1600" height="1067" /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-space container-shell">
+    <div class="grid gap-5 md:grid-cols-12">
+      <div class="photo-frame aspect-[4/3] md:col-span-8"><img src="/images/shinotsu-sky.webp" alt="新篠津村の大きな空と湖" loading="lazy" width="1600" height="1048" /></div>
+      <div class="photo-frame aspect-[4/3] md:col-span-4 md:aspect-auto"><img src="/images/shinotsu-flowers.webp" alt="湖畔の花と青空" loading="lazy" width="1600" height="1067" /></div>
+    </div>
+  </section>
+
+  <section class="section-space border-y border-[var(--line)] bg-white/30">
+    <div class="container-shell">
+      <span class="eyebrow">WAKASAGI FISHING</span><h2 class="display-title mt-5 text-4xl md:text-5xl">冬のワカサギ釣り</h2>
+      <p class="lead-text mt-6">冬のしのつ湖は、北海道ならではのワカサギ釣りの名所です。氷上のドームや貸出し道具を利用して、家族や友人とゆっくり過ごすのに適しています。</p>
+      <div class="mt-10 rounded-2xl border border-[var(--line)] bg-[var(--paper-deep)] p-6 text-sm leading-7 text-[var(--ink-soft)]">
+        <p><strong class="text-[var(--ink)]">ご利用前に：</strong> ワカサギ釣りの営業・予約条件、開催時期や料金は年によって変わります。天候や氷の状況によって中止になることもあるため、訪問前に各施設や村の公式情報で最新状況を必ずご確認ください。</p>
+      </div>
+      <div class="mt-10 grid gap-5 md:grid-cols-3">
+        {[
+          ['氷上のドーム','寒い日も風を避けて過ごせる、冬ならではの釣り体験。','snow'],
+          ['道具の貸出し','初めての方でも楽しめるよう、各施設で貸出しを行っています。','leaf'],
+          ['家族で一日','公園とあわせて、半日〜一日の滞在に対応。','sun'],
+        ].map(([t,d,icon]) => <article class="rounded-2xl border border-[var(--line)] bg-white/55 p-7"><Icon name={icon as 'snow'|'leaf'|'sun'} class="h-7 w-7 text-[var(--lake-deep)]" /><h3 class="mt-6 font-serif text-xl leading-8">{t}</h3><p class="mt-4 text-sm leading-7 text-[var(--ink-soft)]">{d}</p></article>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-space container-shell">
+    <div class="grid gap-12 lg:grid-cols-[1fr_1fr]">
+      <div>
+        <span class="eyebrow">LOCATION & ACCESS</span>
+        <h2 class="display-title mt-5 text-4xl md:text-5xl">しのつ湖への行き方</h2>
+        <dl class="mt-8 divide-y divide-[var(--line)] border-y border-[var(--line)] text-sm">
+          <div class="grid grid-cols-[6rem_1fr] gap-4 py-4"><dt class="font-bold">名称</dt><dd>しのつ湖（しのつ公園）</dd></div>
+          <div class="grid grid-cols-[6rem_1fr] gap-4 py-4"><dt class="font-bold">所在地</dt><dd>{site.address}</dd></div>
+          <div class="grid grid-cols-[6rem_1fr] gap-4 py-4"><dt class="font-bold">座標</dt><dd>43.213277, 141.6447268</dd></div>
+          <div class="grid grid-cols-[6rem_1fr] gap-4 py-4"><dt class="font-bold">駐車場</dt><dd>道の駅・温泉周辺 約100台、無料</dd></div>
+          <div class="grid grid-cols-[6rem_1fr] gap-4 py-4"><dt class="font-bold">電話</dt><dd>しのつ公園（新篠津村）　{site.phone}</dd></div>
+        </dl>
+        <a href={site.mapUrl} target="_blank" rel="noopener noreferrer" class="btn-primary mt-7">Google マップで開く <Icon name="map" class="h-4 w-4" /></a>
+      </div>
+      <div>
+        <iframe src={site.mapEmbedSrc} title="しのつ湖のGoogle マップ" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" class="rounded-2xl border border-[var(--line)]"></iframe>
+        <p class="mt-3 text-[.68rem] leading-5 text-[var(--ink-soft)]">地図はGoogle マップを表示しています。最新の経路はナビゲーションでご確認ください。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-space border-y border-[var(--line)] bg-white/30">
+    <div class="container-shell">
+      <span class="eyebrow">FACILITIES NEARBY</span><h2 class="display-title mt-5 text-4xl md:text-5xl">湖のそばの施設</h2>
+      <p class="lead-text mt-6">しのつ湖の目の前には公園の散歩道があり、隣接して道の駅、温泉、レストランがそろいます。営業状況は季節や日によって変わるため、訪問前にご確認ください。</p>
+      <div class="mt-10 grid gap-5 md:grid-cols-3">
+        {[
+          ['しのつ公園','湖畔の散歩道、芝生、キャンプ場など。年間を通じて無料で散策できます。','map'],
+          ['道の駅 しんしのつ','温泉、宿泊、レストラン、売店がまとまる旅の拠点。地元の米や特産品も。','cart'],
+          ['しんしのつ温泉 たっぷの湯','公園に隣接する天然温泉。2026年9月30日〜2027年12月31日は休館中。','sun'],
+        ].map(([t,d,icon]) => <article class="rounded-2xl border border-[var(--line)] bg-white/55 p-7"><Icon name={icon as 'map'|'cart'|'sun'} class="h-7 w-7 text-[var(--lake-deep)]" /><h3 class="mt-6 font-serif text-xl leading-8">{t}</h3><p class="mt-4 text-sm leading-7 text-[var(--ink-soft)]">{d}</p></article>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-space container-shell">
+    <span class="eyebrow">FAQ</span><h2 class="display-title mt-5 text-4xl md:text-5xl">よくある質問</h2>
+    <div class="mt-10 divide-y divide-[var(--line)] border-y border-[var(--line)]">
+      {lakeFaq.map((item) => (
+        <details class="group py-6">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 text-base font-bold md:text-lg">
+            <span>{item.q}</span>
+            <Icon name="arrow" class="h-4 w-4 shrink-0 text-[var(--lake-deep)] transition group-open:-rotate-90" />
+          </summary>
+          <p class="mt-3 max-w-3xl text-sm leading-7 text-[var(--ink-soft)]">{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+
+  <section class="section-space container-shell">
+    <div class="grid gap-8 rounded-[1.7rem] bg-[var(--ink)] p-8 text-white md:grid-cols-[1fr_auto] md:items-center md:p-12">
+      <div><span class="text-xs font-bold tracking-[.2em] text-[var(--sun)]">PLAN YOUR VISIT</span><h2 class="display-title mt-4 text-3xl md:text-4xl">湖と公園を、一日でめぐる。</h2><p class="mt-5 max-w-3xl text-sm leading-7 text-white/70">しのつ湖の散歩としのつ公園の過ごし方をあわせて計画しましょう。アクセスや駐車場、季節の楽しみ方は各ページで詳しく案内しています。</p></div>
+      <div class="flex flex-wrap gap-3">
+        <a href="/park/" class="btn-primary !border-white !bg-white !text-[var(--ink)]">公園を知る <Icon name="arrow" class="h-4 w-4" /></a>
+        <a href="/access/" class="btn-secondary !border-white/35 !bg-white/10 !text-white">アクセス <Icon name="map" class="h-4 w-4" /></a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

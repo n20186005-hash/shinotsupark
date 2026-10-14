@@ -2,11 +2,15 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import Icon from '@/components/Icon.astro';
+import OnsenClosure from '@/components/OnsenClosure.astro';
 import { seasons } from '@/data/site';
 const images = ['/images/shinotsu-flowers.webp','/images/shinotsu-overview.webp','/images/shinotsu-tower-rocks.webp','/images/shinotsu-bridge.webp'];
 ---
 <BaseLayout title="四季の楽しみ" description="春夏秋冬、しのつ公園と新篠津村で楽しめる湖畔散歩、キャンプ、地元グルメ、ワカサギ釣りを紹介。" image="/images/shinotsu-flowers.webp">
   <PageHero eyebrow="SEASONS" title="同じ湖、四つの旅。" description="風、光、空の色。しのつ公園は季節ごとにまったく違う表情を見せます。訪れる時期に合わせて、服装と過ごし方を選びましょう。" image="/images/shinotsu-flowers.webp" imageAlt="しのつ公園の季節の花" />
+  <section class="container-shell">
+    <OnsenClosure />
+  </section>
   <section class="section-space container-shell">
     <div class="space-y-20">
       {seasons.map((item, i) => (

@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 
-const pages = ['', 'park/', 'season/', 'access/', 'food/', 'around/', 'memory-card/', 'privacy/'];
+const pages = ['', 'park/', 'lake/', 'season/', 'access/', 'food/', 'around/', 'memory-card/', 'privacy/'];
 
 export const GET: APIRoute = ({ site }) => {
   const base = site ?? new URL('https://shinotsupark.com');

@@ -1,10 +1,14 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
+import OnsenClosure from '@/components/OnsenClosure.astro';
 import { foods } from '@/data/site';
 ---
 <BaseLayout title="周辺グルメ" description="しのつ公園周辺で味わえる新篠津産の米、野菜、生乳、味噌を使ったレストランとテイクアウト店を紹介。" image="/images/shinotsu-camp-sign.webp">
   <PageHero eyebrow="LOCAL FOOD" title="風景と一緒に、村を味わう。" description="しのつ公園の周りには、新篠津産のお米や野菜、生乳、味噌を使う店があります。公園に隣接する店と、市街の食事処を組み合わせて選べます。" image="/images/shinotsu-camp-sign.webp" imageAlt="しのつ公園キャンプ場の案内と緑" />
+  <section class="container-shell">
+    <OnsenClosure />
+  </section>
   <section class="section-space container-shell">
     <div class="grid gap-6 md:grid-cols-2">
       {foods.map((food, i) => (
@@ -21,7 +25,7 @@ import { foods } from '@/data/site';
   <section class="border-y border-[var(--line)] bg-white/30">
     <div class="container-shell section-space grid items-center gap-10 lg:grid-cols-2">
       <div class="photo-frame aspect-[4/3]"><img src="/images/shinotsu-flowers.webp" alt="新篠津村の公園風景" loading="lazy" width="1600" height="1067" /></div>
-      <div><span class="eyebrow">A SIMPLE PLAN</span><h2 class="display-title mt-5 text-4xl">湖畔ランチから、温泉へ。</h2><ol class="mt-7 space-y-5 text-sm leading-7 text-[var(--ink-soft)]"><li><strong class="text-[var(--ink)]">11:00</strong>　公園を散歩し、湖面と大きな空を眺める</li><li><strong class="text-[var(--ink)]">12:00</strong>　道の駅周辺で地元食材のランチ</li><li><strong class="text-[var(--ink)]">13:30</strong>　産直市場や売店でお土産を探す</li><li><strong class="text-[var(--ink)]">14:30</strong>　たっぷの湯でゆっくり温まる</li></ol></div>
+      <div><span class="eyebrow">A SIMPLE PLAN</span><h2 class="display-title mt-5 text-4xl">湖畔ランチから、周辺を巡る。</h2><ol class="mt-7 space-y-5 text-sm leading-7 text-[var(--ink-soft)]"><li><strong class="text-[var(--ink)]">11:00</strong>　公園を散歩し、湖面と大きな空を眺める</li><li><strong class="text-[var(--ink)]">12:00</strong>　道の駅周辺で地元食材のランチ</li><li><strong class="text-[var(--ink)]">13:30</strong>　産直市場や売店でお土産を探す</li><li><strong class="text-[var(--ink)]">14:30</strong>　温泉（たっぷの湯は休館中）の代わりに、道の駅で休憩して帰路へ</li></ol></div>
     </div>
   </section>
 </BaseLayout>
