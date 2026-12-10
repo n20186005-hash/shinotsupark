@@ -12,7 +12,17 @@
     "image": "/images/nearby/observatory.webp",
     "photoSource": "https://www.vill.shinshinotsu.hokkaido.jp/stargazing/detail/00003322.html",
     "visit": "晴れている日でも開催の有無を出発前に確認し、屋根が開く観測室に備えて上着を持参しましょう。",
-    "imageOriginal": "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/files/00003300/00003322/20250919115708.jpg"
+    "imageOriginal": "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/files/00003300/00003322/20250919115708.jpg",
+    "background": "2023年に開設された村の天文台。田園に広がる空を生かし、観察会で地域の星空に親しめます。",
+    "features": "屋根が開く観測室では、口径50cmの反射望遠鏡と空との位置関係に注目。",
+    "walk": [
+      "受付で観察対象を聞く",
+      "案内に従って観測室へ",
+      "退出前に屋外で肉眼でも空を見上げる"
+    ],
+    "photoTip": "観察前の明るい時間に、公開入口側から観測室と空を一緒に収めます。",
+    "extraTip": "夜の観察中はスマートフォンの画面を暗くし、照明や撮影は係員の指示に従います。",
+    "managementSource": "https://www.vill.shinshinotsu.hokkaido.jp/stargazing/detail/00003500.html"
   },
   {
     "slug": "farmers-market",
@@ -27,7 +37,17 @@
     "image": "/images/nearby/farmers-market.webp",
     "photoSource": "https://www.vill.shinshinotsu.hokkaido.jp/visit/detail/00002501.html",
     "visit": "米や常温の加工品は先に品定めし、野菜は買い物の最後に選ぶと荷物を持たずに回れます。",
-    "imageOriginal": "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/files/00002500/00002501/sanchoku01.jpg"
+    "imageOriginal": "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/files/00002500/00002501/sanchoku01.jpg",
+    "background": "新篠津の稲作や畑作を、作り手と消費者を結ぶ直売所の品ぞろえから知ることができます。",
+    "features": "袋の品種名や産地表示を見比べると、同じ米や野菜でも地元の農産物の違いが分かります。",
+    "walk": [
+      "売り場入口で旬を確認",
+      "米・加工品の棚へ",
+      "野菜を最後に購入して湖畔側へ"
+    ],
+    "photoTip": "売り場の外から看板と軒先を撮ります。店内や商品を撮る場合は売り場の案内に従います。",
+    "extraTip": "遠方へ帰る日は生鮮品を最後に選び、持ち歩き時間を短くすると便利です。",
+    "managementSource": "https://www.vill.shinshinotsu.hokkaido.jp/visit/detail/00002501.html"
   },
   {
     "slug": "shinshinotsu-roadside-station",
@@ -42,7 +62,17 @@
     "image": "/images/nearby/shinshinotsu-roadside-station.webp",
     "photoSource": "https://www.vill.shinshinotsu.hokkaido.jp/visit/detail/00002500.html",
     "visit": "駐車後は現地の工事区画を確認して湖畔へ。温泉や飲食店を目的にする場合は改修案内を先に見ましょう。",
-    "imageOriginal": "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/files/00002500/00002500/michinoeki01.jpg"
+    "imageOriginal": "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/files/00002500/00002500/michinoeki01.jpg",
+    "background": "新篠津の道の駅は、農産品、温泉、湖畔散策を結び付けてきたドライブ拠点です。",
+    "features": "道の駅の入口側と湖側では視界が変わります。施設と湖の距離が短く、ドライブ休憩を散歩につなげやすい立地です。",
+    "walk": [
+      "駐車後に臨時案内を読む",
+      "利用できる設備を確認",
+      "通行可能な道で湖畔へ"
+    ],
+    "photoTip": "工事柵の外から道の駅のサインを撮り、湖畔の写真は別に撮ると場所が伝わります。",
+    "extraTip": "スタンプが目的の日は、到着前に臨時押印場所と利用時間を確認します。",
+    "managementSource": "https://www.vill.shinshinotsu.hokkaido.jp/visit/detail/00002500.html"
   },
   {
     "slug": "tobetsu-roadside-station",
@@ -57,7 +87,17 @@
     "image": "/images/nearby/tobetsu-roadside-station.webp",
     "photoSource": "https://yorozutsugu.jp/category/MICHI_NIHON_HOKKAIDO/MICHI_NIHON_HOKKAIDO_010.html",
     "visit": "食事を予定するなら店ごとの受付時間を先に確認。食事の後に売店で当別の加工品や農産品を探せます。",
-    "imageOriginal": "https://yorozutsugu.jp/client_info/KEIHAN/itemimage/MICHI_NIHON_HOKKAIDO_010/toubetsu1.jpg"
+    "imageOriginal": "https://yorozutsugu.jp/client_info/KEIHAN/itemimage/MICHI_NIHON_HOKKAIDO_010/toubetsu1.jpg",
+    "background": "当別の北欧との交流を、地域の食や買い物に結び付けた道の駅です。",
+    "features": "ファサードの大きな三角屋根と、その下にまとまる入口や交流スペースを見比べてみましょう。",
+    "walk": [
+      "正面の案内を読む",
+      "食事の受付を先に確認",
+      "帰りに産品売り場へ"
+    ],
+    "photoTip": "駐車車両の通路を避け、正面歩道から屋根の輪郭が入る位置を選びます。",
+    "extraTip": "短い休憩では買い物と食事のどちらか一方を先に決めると時間を管理しやすくなります。",
+    "managementSource": "https://tobest.co.jp/contacts/"
   },
   {
     "slug": "date-museum",
@@ -72,7 +112,17 @@
     "image": "/images/nearby/date-museum.webp",
     "photoSource": "https://natsu168kashi.seesaa.net/article/488177232.html",
     "visit": "展示で伊達家が当別へ移った背景を押さえてから、別館で建物のつくりに目を向けると理解が深まります。",
-    "imageOriginal": "https://natsu168kashi.up.seesaa.net/image/IMG_9536.jpeg"
+    "imageOriginal": "https://natsu168kashi.up.seesaa.net/image/IMG_9536.jpeg",
+    "background": "伊達家と当別開拓の関係を、家に伝わった品や町の歴史資料でたどります。",
+    "features": "資料を展示する記念館と、住まいの空間を伝える伊達邸別館を一組として見るのが見どころです。",
+    "walk": [
+      "記念館で移住の経緯を読む",
+      "別館へ移動",
+      "公開部分で部屋の使い方や建具を見る"
+    ],
+    "photoTip": "公開通路から別館を斜めに撮ると、屋根と入口の奥行きが分かります。",
+    "extraTip": "両館を見たい場合は、町の案内で希望日の公開時間を先にそろえて確認します。",
+    "managementSource": "https://kanko-tobetsu.jp/gallery/%E5%BD%93%E5%88%A5%E4%BC%8A%E9%81%94%E8%A8%98%E5%BF%B5%E9%A4%A8%E3%83%BB%E4%BC%8A%E9%81%94%E9%82%B8%E5%88%A5%E9%A4%A8/"
   },
   {
     "slug": "sweden-center",
@@ -87,7 +137,17 @@
     "image": "/images/nearby/sweden-center.webp",
     "photoSource": "https://www.jalan.net/kankou/spt_01303aj2200025271/",
     "visit": "交流センターの公開部分から回り、体験に参加する日は展示を見る時間と受付時間を分けて計画します。",
-    "imageOriginal": "https://cdn.jalan.jp/jalan/img/5/spot/0025/KL/01303aj2200025271_2.jpg"
+    "imageOriginal": "https://cdn.jalan.jp/jalan/img/5/spot/0025/KL/01303aj2200025271_2.jpg",
+    "background": "当別とスウェーデンの交流を伝える拠点。北欧の手仕事を紹介する展示や活動に触れられます。",
+    "features": "赤い外壁と白い窓枠の対比に注目すると、建物の外観にも施設の交流テーマが表れています。",
+    "walk": [
+      "センターの公開入口へ",
+      "展示を見る",
+      "事前に申し込んだ工芸体験へ"
+    ],
+    "photoTip": "住宅地の敷地を避け、施設の公開側から屋根と窓枠が見える位置を選びます。",
+    "extraTip": "工芸体験が目的なら、開催日時と申込方法を先に照合します。",
+    "managementSource": "https://kanko-tobetsu.jp/gallery/%E4%B8%80%E8%88%AC%E8%B2%A1%E5%9B%A3%E6%B3%95%E4%BA%BA-%E3%82%B9%E3%82%A6%E3%82%A7%E3%83%BC%E3%83%87%E3%83%B3%E4%BA%A4%E6%B5%81%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/"
   },
   {
     "slug": "futomi-onsen",
@@ -102,7 +162,17 @@
     "image": "/images/nearby/futomi-onsen.webp",
     "photoSource": "https://www.visit-hokkaido.jp/etabigift/shop/detail_12512.html",
     "visit": "受付で入館区分を選び、入浴と食事の順番を決めます。日帰り利用なら帰りの列車の時刻も控えておきます。",
-    "imageOriginal": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/2512/12512_7_l.jpg"
+    "imageOriginal": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/2512/12512_7_l.jpg",
+    "background": "太美の市街にある温浴施設で、駅周辺と田園地帯を巡る途中の休憩先として組み込めます。",
+    "features": "浴場、食事、休憩の機能が施設内にまとまり、入館後に移動を増やさずに過ごせます。",
+    "walk": [
+      "正面受付へ",
+      "入館プランに沿って浴場へ",
+      "休憩を取って駅や駐車場へ"
+    ],
+    "photoTip": "外観は歩行者用の入口から撮影。浴場や脱衣所での撮影は控えます。",
+    "extraTip": "日帰り列車を使う日は、入浴後の着替え時間を含めて帰りの列車を決めます。",
+    "managementSource": "https://kanko-tobetsu.jp/gallery/%E5%8C%97%E6%B5%B7%E9%81%93-%E3%81%B5%E3%81%A8%E3%81%BF%E9%8A%98%E6%B3%89-%E4%B8%87%E8%91%89%E3%81%AE%E6%B9%AF/"
   },
   {
     "slug": "kamuishiri-forest",
@@ -117,7 +187,17 @@
     "image": "/images/nearby/kamuishiri-forest.webp",
     "photoSource": "https://www.visit-hokkaido.jp/spot/detail_13140.html",
     "visit": "管理棟で歩道の状況を聞き、初回は短い遊歩道を往復。登山口に進む場合は散策と別に時間を見積もります。",
-    "imageOriginal": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/3140/13140_1_l.jpg"
+    "imageOriginal": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/3140/13140_1_l.jpg",
+    "background": "道民の森の神居尻地区は、森林に親しむ散策や自然学習と、山へ向かう登山の拠点を備えています。",
+    "features": "建物より地形が主役。開けた管理棟周辺と、遊歩道に入った先の樹冠や足元の違いを観察します。",
+    "walk": [
+      "管理棟で地図を見る",
+      "短い遊歩道を選ぶ",
+      "同じ入口へ戻る"
+    ],
+    "photoTip": "管理棟近くの開けた場所から森の縁を広く取り、登山道では立ち止まれる場所を選びます。",
+    "extraTip": "散策と登山では装備と行程を分け、出発前に地区の通行情報を確認します。",
+    "managementSource": "https://dominno-mori.org/contact/"
   },
   {
     "slug": "kabato-museum",
@@ -132,7 +212,17 @@
     "image": "/images/nearby/kabato-museum.webp",
     "photoSource": "https://hokkaidolikers.com/archives/37633",
     "visit": "旧本庁舎と資料展示を順に見たあと、町の散策を加えると開拓史と現在の街並みを合わせて見られます。",
-    "imageOriginal": "https://hokkaidolikers.com/uploads/2021/04/ab20d159e41e49359d62ef6207d27098.jpg"
+    "imageOriginal": "https://hokkaidolikers.com/uploads/2021/04/ab20d159e41e49359d62ef6207d27098.jpg",
+    "background": "明治期の樺戸集治監を軸に、集治監の設置と月形の町の形成をたどる博物館です。",
+    "features": "旧本庁舎の建物を起点に、行政の施設が使われていた空間と、資料展示の説明を照らし合わせます。",
+    "walk": [
+      "旧本庁舎から入る",
+      "集治監の生活と作業の展示へ",
+      "月形の地域史を扱う資料まで読む"
+    ],
+    "photoTip": "公開通路から旧本庁舎の正面を撮ると、玄関の位置と屋根の形が伝わります。館内は掲示に従います。",
+    "extraTip": "皆楽公園も巡るなら、閉館時刻のある博物館を先に訪れます。",
+    "managementSource": "https://hokkaido-digital-museum.jp/facility/tsukigata_kabato/"
   },
   {
     "slug": "kairaku-park",
@@ -147,7 +237,17 @@
     "image": "/images/nearby/kairaku-park.webp",
     "photoSource": "https://agri.mynavi.jp/tsukigata/",
     "visit": "水辺を一周する必要はありません。短い立ち寄りなら管理棟側から湖畔に出て、明るいうちに同じ道を戻ります。",
-    "imageOriginal": "https://agri.mynavi.jp/file/tsukigata/img/02ex02.jpg"
+    "imageOriginal": "https://agri.mynavi.jp/file/tsukigata/img/02ex02.jpg",
+    "background": "月形の水辺を活用したレクリエーション公園。キャンプなどの滞在と日中の散策を組み合わせられます。",
+    "features": "赤い橋は水面を横切る視線の目印。岸からは橋と対岸の緑の重なりが見えます。",
+    "walk": [
+      "管理棟周辺で園内図を読む",
+      "水辺の公開通路を歩く",
+      "橋が見える岸で折り返す"
+    ],
+    "photoTip": "橋を横から見渡せる公開通路に立ち、水面の反射も画面に入れます。",
+    "extraTip": "キャンプ区画と散歩の通路を分けて歩き、閉園情報を確認してから出発します。",
+    "managementSource": "https://kairakukoen.com/"
   },
   {
     "slug": "tsukigata-maruyama",
@@ -162,14 +262,24 @@
     "image": "/images/nearby/tsukigata-maruyama.webp",
     "photoSource": "https://www.town.tsukigata.hokkaido.jp/page/1099.html",
     "visit": "展望台では市街地の位置を確かめ、戻りにスギ林の足元と木立の間隔を見ながら歩きます。",
-    "imageOriginal": "https://www.town.tsukigata.hokkaido.jp/uploaded/image/1525.jpg"
+    "imageOriginal": "https://www.town.tsukigata.hokkaido.jp/uploaded/image/1525.jpg",
+    "background": "集治監の開庁十周年を記念して植えられたスギ林が、町の歴史を伝えます。",
+    "features": "展望台では市街地と田園の広がりを、スギ林では幹の並びと地形の傾斜を見比べられます。",
+    "walk": [
+      "町の案内に沿って公園へ",
+      "展望台で市街地を眺める",
+      "足元がよい範囲でスギ林側へ"
+    ],
+    "photoTip": "展望台の手すり内から町を広く撮り、林では公開通路から幹の列を奥へ入れます。",
+    "extraTip": "雨や雪解けで足元が悪い日は、展望台へ向かう区間だけに絞ります。",
+    "managementSource": "https://www.town.tsukigata.hokkaido.jp/page/1099.html"
   },
   {
     "slug": "gyokusenkan",
     "name": "玉泉館跡地公園",
     "area": "岩見沢市",
     "street": "東山3丁目3-1",
-    "operator": "岩見沢市（公園案内）",
+    "operator": "馬淵・庭建共同企業体（指定管理）",
     "summary": "旧温泉旅館の庭園を生かした日本庭園。心字池の対岸から太鼓橋と茶室を一緒に眺められます。",
     "access": "岩見沢市街から東山の庭園入口へ。",
     "practical": "閉園日と茶室利用は管理者案内を参照",
@@ -177,14 +287,24 @@
     "image": "/images/nearby/gyokusenkan.webp",
     "photoSource": "https://www.visit-hokkaido.jp/en/spot/detail_11435.html",
     "visit": "池の周りを歩きながら橋、茶室、水面の映り込みを順に見ます。池の対岸は全体の配置が分かる位置です。",
-    "imageOriginal": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/1435/11435_1_l.jpg"
+    "imageOriginal": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/1435/11435_1_l.jpg",
+    "background": "旧温泉旅館の庭園跡を整備した公園。旅館時代の景観を池と茶室の配置からたどれます。",
+    "features": "心字池と中島の太鼓橋、茶室の屋根を一緒に見ると日本庭園の構成が分かります。",
+    "walk": [
+      "入口から池へ",
+      "橋と茶室が見える対岸へ",
+      "池沿いの通路で入口へ戻る"
+    ],
+    "photoTip": "対岸の通路から太鼓橋と茶室を望み、風の弱い日は池の反射を入れます。",
+    "extraTip": "茶室の利用と庭の散策では条件が異なるため、入室を希望する場合は管理者案内を確認します。",
+    "managementSource": "https://www.gyokusenkan.jp/office.html"
   },
   {
     "slug": "iwamizawa-rose-garden",
     "name": "いわみざわ公園バラ園",
     "area": "岩見沢市",
     "street": "志文町794番地",
-    "operator": "岩見沢市（公園案内）",
+    "operator": "空知リゾートシティ株式会社（指定管理）",
     "summary": "寒冷地向きのバラやハマナスを品種札と見比べて歩きます。天候に合わせて色彩館も選べます。",
     "access": "志文方面のバラ園入口を指定。",
     "practical": "屋外園無料・色彩館は別案内",
@@ -192,7 +312,17 @@
     "image": "/images/nearby/iwamizawa-rose-garden.webp",
     "photoSource": "https://www.visit-hokkaido.jp/spot/detail_10261.html",
     "visit": "屋外園では同じ色の花も品種札で違いを比べます。雨の日は色彩館の開館情報を先に確認します。",
-    "imageOriginal": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0261/10261_8_l.jpg"
+    "imageOriginal": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0261/10261_8_l.jpg",
+    "background": "冷涼な北海道の気候に適したバラを集める庭園。ハマナスなど身近な野生種との違いも見られます。",
+    "features": "屋外の植栽区画と屋内の色彩館で、花の見せ方や気温に合わせた管理の違いに注目します。",
+    "walk": [
+      "バラ園入口から品種札を確認",
+      "屋外の花壇を一つずつ巡る",
+      "色彩館の開館日に屋内へ"
+    ],
+    "photoTip": "通路に立ち、前景の花と奥の花壇を一緒に撮ると園内の広がりが伝わります。",
+    "extraTip": "花期には天気と開花情報を確認し、香りを見る日と屋内展示を中心にする日を選べます。",
+    "managementSource": "https://www.city.iwamizawa.hokkaido.jp/soshiki/koenryokuchikankyoka/iwamizawashi_shokai/1/3/4365.html"
   },
   {
     "slug": "hokkaido-greenland",
@@ -207,7 +337,17 @@
     "image": "/images/nearby/hokkaido-greenland.webp",
     "photoSource": "https://travel.rakuten.co.jp/HOTEL/104668/CUSTOM/104668100120142605.html",
     "visit": "最初に運行一覧と身長制限を見て、同行者全員が乗れる遊具を選びます。観覧車を起点に園内を見渡せます。",
-    "imageOriginal": "https://trvimg.r10s.jp/share/image_up/104668/LARGE/d7effe20f9d0b6a78818e4a95688b6092dabc005.47.1.26.2.jpg"
+    "imageOriginal": "https://trvimg.r10s.jp/share/image_up/104668/LARGE/d7effe20f9d0b6a78818e4a95688b6092dabc005.47.1.26.2.jpg",
+    "background": "岩見沢の志文地区にある遊園地。大観覧車が公園周辺の景観の目印になっています。",
+    "features": "入場口から見上げる観覧車と、園内で間近に見る遊具では高さや動きの感じ方が変わります。",
+    "walk": [
+      "ゲートで運行表を確認",
+      "乗りたい遊具を先に回る",
+      "天候と待ち時間を見て観覧車へ"
+    ],
+    "photoTip": "歩行者通路から観覧車の円とゲート周辺を一緒に撮ります。",
+    "extraTip": "子どもと行く場合は入園前に身長条件を確認し、全員で乗れる遊具を決めておきます。",
+    "managementSource": "https://www.h-greenland.com/"
   },
   {
     "slug": "ayame-park",
@@ -222,7 +362,17 @@
     "image": "/images/nearby/ayame-park.webp",
     "photoSource": "https://www.city.iwamizawa.hokkaido.jp/soshiki/koenryokuchikankyoka/iwamizawashi_shokai/1/3/3767.html",
     "visit": "立ち止まって観察するなら通路の端へ。花が多い区画だけを回ると森林散策の時間も残せます。",
-    "imageOriginal": "https://www.city.iwamizawa.hokkaido.jp/material/images/group/35/content_20170712_145040.jpg"
+    "imageOriginal": "https://www.city.iwamizawa.hokkaido.jp/material/images/group/35/content_20170712_145040.jpg",
+    "background": "岩見沢の花の公園。アヤメ類をまとめて見られるため、同じ時期の花を比べやすい場所です。",
+    "features": "花壇の区画に沿って歩くと、花弁の色、模様、草丈の違いが見えてきます。",
+    "walk": [
+      "入口から花壇へ",
+      "通路を進んで異なる花色を比べる",
+      "混雑区間を避けて戻る"
+    ],
+    "photoTip": "花壇に入らず、通路から手前の花に焦点を合わせ、背景に花の列を入れます。",
+    "extraTip": "開花時期には花壇の通路に人が集まるため、撮影は短時間で切り上げます。",
+    "managementSource": "https://www.city.iwamizawa.hokkaido.jp/soshiki/koenryokuchikankyoka/iwamizawashi_shokai/1/3/3767.html"
   },
   {
     "slug": "kitamura-onsen",
@@ -237,7 +387,17 @@
     "image": "/images/nearby/kitamura-onsen.webp",
     "photoSource": "https://www.city.iwamizawa.hokkaido.jp/kanko/tomaru/8895.html",
     "visit": "日帰り入浴が目的なら最終受付を確認し、食事や休憩も入れる日は滞在時間に余裕を持たせます。",
-    "imageOriginal": "https://www.city.iwamizawa.hokkaido.jp/material/images/group/30/content_20170720_113714.jpg"
+    "imageOriginal": "https://www.city.iwamizawa.hokkaido.jp/material/images/group/30/content_20170720_113714.jpg",
+    "background": "北村の農村地帯にある温泉施設。岩見沢市街から田園へ足を伸ばす行程に組み込めます。",
+    "features": "宿泊の玄関・受付と、大小の露天風呂を備えた浴場が一つの施設にまとまっています。",
+    "walk": [
+      "正面受付で日帰り利用を申し込む",
+      "館内案内に沿って浴場へ",
+      "休憩後に出発"
+    ],
+    "photoTip": "玄関前の歩行スペースから外観を撮ります。浴場の撮影は控えます。",
+    "extraTip": "到着が遅い日は終了時刻と最終受付を分けて確認します。",
+    "managementSource": "https://www.city.iwamizawa.hokkaido.jp/kanko/tomaru/8895.html"
   },
   {
     "slug": "tonebetsu-forest",
@@ -252,7 +412,17 @@
     "image": "/images/nearby/tonebetsu-forest.webp",
     "photoSource": "https://www.jalan.net/kankou/spt_01210ca3280039950/photo/",
     "visit": "入口の案内図で最初に折り返し地点を決めます。未舗装の区間を歩く日は靴の汚れも見込んでおきます。",
-    "imageOriginal": "https://cdn.jalan.jp/jalan/img/8/kuchikomi/4948/KL/7f043_0004948923_1.JPG"
+    "imageOriginal": "https://cdn.jalan.jp/jalan/img/8/kuchikomi/4948/KL/7f043_0004948923_1.JPG",
+    "background": "岩見沢の市街地に接して残る利根別原生林は、ここで都市の緑と森林を続けて体験できる場所です。",
+    "features": "木造のウォーキングセンターから樹林内へ進むと、道幅、木陰、林床の見え方が変わります。",
+    "walk": [
+      "センター側の地図を読む",
+      "往復しやすい歩道へ",
+      "分岐標識を見て同じ入口へ戻る"
+    ],
+    "photoTip": "歩道の分岐手前から木立の奥行きを撮ります。植物を踏まない位置を選びます。",
+    "extraTip": "散策前に歩道の通行情報を確認し、時間が短い日は入口から近い区間に絞ります。",
+    "managementSource": "https://iwamizawa-kankou.jp/facility_post/2927/"
   },
   {
     "slug": "machimura-farm",
@@ -267,7 +437,17 @@
     "image": "/images/nearby/machimura-farm.webp",
     "photoSource": "https://www.city.ebetsu.hokkaido.jp/soshiki/shogaigakushu/146446.html",
     "visit": "旧住宅を先に見てから牛舎へ行くと、暮らしと仕事に使われた建物の規模の違いが分かります。",
-    "imageOriginal": "https://www.city.ebetsu.hokkaido.jp/uploaded/image/53864.jpg"
+    "imageOriginal": "https://www.city.ebetsu.hokkaido.jp/uploaded/image/53864.jpg",
+    "background": "町村農場の旧施設は、江別で進んだ酪農の歴史と牛舎の作業環境を伝えています。",
+    "features": "旧町村邸の住宅としての姿と、キング式牛舎の屋根や規模を比べると用途の違いが分かります。",
+    "walk": [
+      "旧町村邸へ",
+      "公開されていれば牛舎の展示へ",
+      "外から二棟の配置を振り返る"
+    ],
+    "photoTip": "敷地内の公開通路から牛舎を斜めに眺め、屋根と壁面を一緒に入れます。",
+    "extraTip": "棟ごとの公開期間を確認し、閉館中の建物は公開通路から外観を見ます。",
+    "managementSource": "https://www.city.ebetsu.hokkaido.jp/soshiki/shogaigakushu/146446.html"
   },
   {
     "slug": "ceramic-art-center",
@@ -282,7 +462,17 @@
     "image": "/images/nearby/ceramic-art-center.webp",
     "photoSource": "https://www.sapporo.travel/sightseeing.photolibrary/area/area08/4480/",
     "visit": "作品展示から始めて地元のれんがの展示へ。陶芸体験を希望する日は展示だけの日と所要時間を分けて考えます。",
-    "imageOriginal": "https://sapporotravel.s3-ap-northeast-1.amazonaws.com/st/ph/img/c203-002-s.jpg"
+    "imageOriginal": "https://sapporotravel.s3-ap-northeast-1.amazonaws.com/st/ph/img/c203-002-s.jpg",
+    "background": "江別のれんが産業と陶芸文化を同じ施設で学べます。材料、焼成、製品の用途をつなげて見ると展示が理解しやすくなります。",
+    "features": "館内では器などの陶芸作品と、建築に使われるれんがの表面や色を見比べられます。",
+    "walk": [
+      "受付から陶芸展示へ",
+      "れんが資料へ移動",
+      "体験日は別枠で工房へ"
+    ],
+    "photoTip": "外の公開通路から入口側の外観を撮ります。展示室での撮影は作品ごとの表示に従います。",
+    "extraTip": "展示を見終える時刻と陶芸体験の受付を別に見積もります。",
+    "managementSource": "https://www.city.ebetsu.hokkaido.jp/site/ceramic/index.html"
   },
   {
     "slug": "tonden-museum",
@@ -297,7 +487,17 @@
     "image": "/images/nearby/tonden-museum.webp",
     "photoSource": "https://ameblo.jp/hokkaidoningen/entry-12873915366.html",
     "visit": "外から建物の配置を見て、公開日に中の資料を読むと、建物が部隊の拠点だった頃の用途を想像しやすくなります。",
-    "imageOriginal": "https://stat.ameba.jp/user_images/20241105/20/hokkaidoningen/0c/f4/j/o0866065015506584123.jpg"
+    "imageOriginal": "https://stat.ameba.jp/user_images/20241105/20/hokkaidoningen/0c/f4/j/o0866065015506584123.jpg",
+    "background": "野幌屯田兵第二中隊本部を保存した資料館。屯田兵の組織と地域の成り立ちを結び付けて見られます。",
+    "features": "かつての中隊本部の玄関、窓の並び、建物に向かう通路に注目してから館内の資料を読みます。",
+    "walk": [
+      "野幌駅から入口へ",
+      "公開日に館内を見学",
+      "歩道へ戻って外観を振り返る"
+    ],
+    "photoTip": "門の外側の通行を妨げない位置から、門と玄関を正面に収めます。",
+    "extraTip": "季節の公開日が限られるため、駅から歩く前に市の開館案内を確認します。",
+    "managementSource": "https://www.city.ebetsu.hokkaido.jp/site/kyouiku/3027.html"
   },
   {
     "slug": "forest-visitor-center",
@@ -312,7 +512,17 @@
     "image": "/images/nearby/forest-visitor-center.webp",
     "photoSource": "https://map.uu-hokkaido.jp/e/sapporo-visitors-center/",
     "visit": "館内で季節の見どころを一つ決め、森へ出るなら大沢口へ戻る道を地図で見ておきます。",
-    "imageOriginal": "https://map.uu-hokkaido.jp/images/2018/02/gaikann-700x525.jpg"
+    "imageOriginal": "https://map.uu-hokkaido.jp/images/2018/02/gaikann-700x525.jpg",
+    "background": "野幌森林公園を訪れる人に、身近な動植物や散策路を伝える自然学習の拠点です。",
+    "features": "交流館は大沢口の近くにあり、建物の外で森林の縁、館内で季節の自然情報を観察できます。",
+    "walk": [
+      "交流館で季節展示を見る",
+      "大沢口で経路を確認",
+      "無理のない範囲で同じ入口に戻る"
+    ],
+    "photoTip": "館の外から木立と建物を入れ、森では歩道上から葉や木肌を撮ります。",
+    "extraTip": "野鳥や花を探す場合は、館内で最近の観察情報を見てから歩きます。",
+    "managementSource": "https://www.kaitaku.or.jp/nfpvc/info.htm"
   },
   {
     "slug": "hokkaido-museum",
@@ -327,7 +537,17 @@
     "image": "/images/nearby/hokkaido-museum.webp",
     "photoSource": "https://hokkaido-digital-museum.jp/facility/hm/",
     "visit": "総合展示に時間を取り、特別展も見る場合はそれぞれの最終入場時刻から逆算して回ります。",
-    "imageOriginal": "https://hokkaido-digital-museum.jp/wp-content/uploads/2021/06/hm_gaikan-scaled.jpg"
+    "imageOriginal": "https://hokkaido-digital-museum.jp/wp-content/uploads/2021/06/hm_gaikan-scaled.jpg",
+    "background": "北海道の自然史、アイヌ文化、人々の暮らしの変化を一つの順路で学べる総合博物館です。",
+    "features": "外観のれんが色の壁と広い正面階段が目印。館内では時代とテーマの区切りを見ながら進みます。",
+    "walk": [
+      "総合展示の導入へ",
+      "アイヌ文化の展示を読む",
+      "関心に合わせ特別展を追加"
+    ],
+    "photoTip": "正面の広場から入口と階段を広く撮ります。展示品の撮影は館内の表示を参照します。",
+    "extraTip": "博物館と開拓の村を同日に見る際は、屋内展示と屋外散策の時間を別々に確保します。",
+    "managementSource": "https://hokkaido-digital-museum.jp/facility/hm/"
   },
   {
     "slug": "historical-village",
@@ -342,7 +562,17 @@
     "image": "/images/nearby/historical-village.webp",
     "photoSource": "https://www.visit-hokkaido.jp/en/spot/detail_10029.html",
     "visit": "市街地群を見てから別の地区へ。全域を急いで回るより、建物の内部まで見たい地区を一つ選ぶと歩きやすくなります。",
-    "imageOriginal": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0029/10029_3_l.jpg"
+    "imageOriginal": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0029/10029_3_l.jpg",
+    "background": "北海道各地の建物を移築・復元し、開拓期以降の暮らしを地区ごとに伝える野外博物館です。",
+    "features": "八角塔を備えた旧開拓使札幌本庁舎のほか、商家、農家、漁家の屋根や間取りを比較できます。",
+    "walk": [
+      "入口で地図を取る",
+      "市街地群の通りを歩く",
+      "時間に合わせ農村か漁村を一つ追加"
+    ],
+    "photoTip": "公開路から八角塔と正面の窓列を撮り、通りでは建物が連なる方向に構えます。",
+    "extraTip": "屋外を歩く距離が長くなるため、冬期の施設運行と閉村前の帰着時間を確認します。",
+    "managementSource": "https://www.kaitaku.or.jp/"
   },
   {
     "slug": "river-station",
@@ -357,7 +587,17 @@
     "image": "/images/nearby/river-station.webp",
     "photoSource": "https://hokkaidolikers.com/archives/88502",
     "visit": "外輪船の模型と河川の展示を見たあと、大川通へ出て川と市街地の位置関係を確かめられます。",
-    "imageOriginal": "https://hokkaidolikers.com/uploads/2025/08/038b57a32ff9f6c8edcc3dce232ad475-1536x1152.jpg"
+    "imageOriginal": "https://hokkaidolikers.com/uploads/2025/08/038b57a32ff9f6c8edcc3dce232ad475-1536x1152.jpg",
+    "background": "石狩川の治水と、かつて水運を担った外輪船を紹介する河川防災の施設です。",
+    "features": "展示された船の船底と側面を見比べると、川を行き来した船の造りが具体的に分かります。",
+    "walk": [
+      "建物の入口から治水展示へ",
+      "外輪船の展示を見る",
+      "大川通側へ戻る"
+    ],
+    "photoTip": "撮影表示に従い、通路を空けて船体を斜め下から撮ると形が伝わります。",
+    "extraTip": "水位や天候が不安定な日は館内を中心に回り、河川敷へは進みません。",
+    "managementSource": "https://www.ebetsu-kanko.jp/archives/sightseeing/2023.html"
   },
   {
     "slug": "arte-piazza",
@@ -372,7 +612,17 @@
     "image": "/images/nearby/arte-piazza.webp",
     "photoSource": "https://www.city.bibai.hokkaido.jp/site/shougaikanrishisetsu/1175.html",
     "visit": "旧校舎から芝生へ歩き、同じ彫刻を違う方向から眺めます。作品の近くでは現地の鑑賞案内に従いましょう。",
-    "imageOriginal": "https://www.city.bibai.hokkaido.jp/uploaded/image/4146.png"
+    "imageOriginal": "https://www.city.bibai.hokkaido.jp/uploaded/image/4146.png",
+    "background": "旧校舎を生かした安田侃の彫刻美術館。学校だった空間と屋外作品が同じ敷地にあります。",
+    "features": "校舎の窓や床の素材と、屋外に置かれた石の彫刻を見比べると、光と素材の関係が分かります。",
+    "walk": [
+      "旧校舎側の展示を見学",
+      "芝生側の作品へ",
+      "帰りに離れた位置から同じ作品を見直す"
+    ],
+    "photoTip": "公開通路から作品と旧校舎を同じ画面に入れ、彫刻の周りの余白を残します。",
+    "extraTip": "雨の日は校舎を中心に。屋外では作品周辺や芝生の利用表示を守ります。",
+    "managementSource": "https://www.city.bibai.hokkaido.jp/site/shougaikanrishisetsu/1175.html"
   },
   {
     "slug": "miyajima-numa",
@@ -387,7 +637,17 @@
     "image": "/images/nearby/miyajima-numa.webp",
     "photoSource": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/miyajimanuma.html",
     "visit": "センターで当日の飛来情報を聞き、観察場所へ。夕方に立ち寄る場合は暗くなる前の帰路も決めておきます。",
-    "imageOriginal": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/img/photo_miyajimanuma02.jpg"
+    "imageOriginal": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/img/photo_miyajimanuma02.jpg",
+    "background": "ラムサール条約に登録された湿地で、渡り鳥が移動の途中に利用する重要な休息地です。",
+    "features": "建築より水面と岸の境目に注目。鳥の群れ、周囲の空、水面の距離感を観察地点から見渡せます。",
+    "walk": [
+      "センターで飛来情報を読む",
+      "指定観察地点へ",
+      "同じ公開ルートで戻る"
+    ],
+    "photoTip": "観察地点から望遠で群れを撮ります。近づくために農道や岸へは入りません。",
+    "extraTip": "双眼鏡を持参し、飛来期は鳥を驚かせないよう照明や大きな音を控えます。",
+    "managementSource": "https://www.city.bibai.hokkaido.jp/site/miyajimanuma/848.html"
   },
   {
     "slug": "coal-memorial-park",
@@ -402,7 +662,17 @@
     "image": "/images/nearby/coal-memorial-park.webp",
     "photoSource": "https://cooljapan-videos.com/jp/user/mjwa481c/posts/102hpbk0",
     "visit": "立坑櫓を見上げてから、谷の斜面と公開されている遺構の位置を見比べます。柵の外から撮影してください。",
-    "imageOriginal": "https://img.cooljapan-videos.com/files/member_posts/image/a4fbcee7d2de19d237955157e78b11c524c2ca2f.jpg"
+    "imageOriginal": "https://img.cooljapan-videos.com/files/member_posts/image/a4fbcee7d2de19d237955157e78b11c524c2ca2f.jpg",
+    "background": "美唄の炭鉱の記憶を伝える公園。かつての採炭を支えた立坑櫓が残っています。",
+    "features": "赤い鉄骨の櫓を下から見上げ、谷の斜面や周辺遺構との位置関係を見比べます。",
+    "walk": [
+      "公開入口へ",
+      "案内板を読む",
+      "柵の外側から櫓と斜面を見渡す"
+    ],
+    "photoTip": "広角で櫓全体を撮り、別の一枚では鉄骨の継ぎ目と斜材を望遠で切り取ります。",
+    "extraTip": "遺構には立ち入らず、冬は道路や入口の通行状況を確認します。",
+    "managementSource": "https://www.japan47go.travel/ja/detail/fb2b948a-c7f4-4b1e-b099-2b42a7c53569"
   },
   {
     "slug": "tomei-park",
@@ -417,7 +687,17 @@
     "image": "/images/nearby/tomei-park.webp",
     "photoSource": "https://ameblo.jp/yabuki-0626/entry-12804277638.html",
     "visit": "春はサクラ、初夏はツツジを目安に。花の道では通行の妨げにならない場所から写真を撮ります。",
-    "imageOriginal": "https://stat.ameba.jp/user_images/20230523/19/yabuki-0626/a1/08/j/o1024068315288414971.jpg"
+    "imageOriginal": "https://stat.ameba.jp/user_images/20230523/19/yabuki-0626/a1/08/j/o1024068315288414971.jpg",
+    "background": "美唄の花の名所として親しまれる公園。サクラとツツジの時期では散策の主役が入れ替わります。",
+    "features": "花の並ぶ園路と高台の見晴らしの変化が見どころ。花期でも景色を広く見渡せる区間があります。",
+    "walk": [
+      "花壇や並木側から入る",
+      "花の並ぶ園路を歩く",
+      "体力と時間に合わせ高台へ"
+    ],
+    "photoTip": "並木の通路脇から花の奥行きを撮り、高台では園路と斜面の広がりを収めます。",
+    "extraTip": "花期の混雑時は指定駐車場所を使い、三脚は通路を塞がないようにします。",
+    "managementSource": "https://www.ms11.or.jp/bibai/%E6%9D%B1%E6%98%8E%E5%85%AC%E5%9C%92/"
   },
   {
     "slug": "bibai-local-museum",
@@ -432,7 +712,17 @@
     "image": "/images/nearby/bibai-local-museum.webp",
     "photoSource": "https://www.city.bibai.hokkaido.jp/soshiki/37/1218.html",
     "visit": "炭鉱関係の展示を見て、屋外の炭鉱メモリアル森林公園へ続けると、道具と構造物を結び付けて見られます。",
-    "imageOriginal": "https://www.city.bibai.hokkaido.jp/uploaded/image/4279.JPG"
+    "imageOriginal": "https://www.city.bibai.hokkaido.jp/uploaded/image/4279.JPG",
+    "background": "地域の暮らしと炭鉱の歴史を資料で伝える美唄の史料館です。",
+    "features": "館内では生活道具と採炭に関わる資料を見比べると、仕事と家庭のつながりが伝わります。",
+    "walk": [
+      "駅側から史料館へ",
+      "生活と産業の展示を読む",
+      "時間があれば炭鉱遺構へ移動"
+    ],
+    "photoTip": "入口前の歩行スペースから建物の外観を撮り、館内は撮影表示を確認します。",
+    "extraTip": "炭鉱公園と同日に行くなら、閉館時刻がある史料館を先に見学します。",
+    "managementSource": "https://www.city.bibai.hokkaido.jp/soshiki/37/1218.html"
   },
   {
     "slug": "pipa-onsen",
@@ -447,7 +737,17 @@
     "image": "/images/nearby/pipa-onsen.webp",
     "photoSource": "https://www.yu-rinkan.com/spa/",
     "visit": "温泉だけに立ち寄る日は日帰り受付へ。東明公園から続けて回る場合は、公園の散歩を先にすると湯上がりに移動を減らせます。",
-    "imageOriginal": "https://www.yu-rinkan.com/img/spa_02-1.jpg"
+    "imageOriginal": "https://www.yu-rinkan.com/img/spa_02-1.jpg",
+    "background": "東明地区の散策や花見と組み合わせやすい温泉施設で、日帰り入浴と宿泊に対応します。",
+    "features": "露天風呂にある洞窟を思わせる空間と、外の景色を切り取る開口部が特徴です。",
+    "walk": [
+      "正面玄関へ",
+      "日帰り受付で利用案内を読む",
+      "入浴後に休憩して帰路へ"
+    ],
+    "photoTip": "外観は玄関の歩行者側から。浴場と脱衣所では撮影を控えます。",
+    "extraTip": "東明公園とセットなら園内の散策を先に済ませ、温泉へは別の入口から向かいます。",
+    "managementSource": "https://www.yu-rinkan.com/eigyoujikann/"
   },
   {
     "slug": "mie-lake-park",
@@ -462,7 +762,17 @@
     "image": "/images/nearby/mie-lake-park.webp",
     "photoSource": "https://domingo.ne.jp/spot/1906",
     "visit": "散策だけなら水面の見える区間を短く往復。キャンプ利用者の区画や荷物の近くを通らずに歩きます。",
-    "imageOriginal": "https://api.domingo.ne.jp/upload/event_category/202207/d41bf52335850365b95b42d966072df8.jpg"
+    "imageOriginal": "https://api.domingo.ne.jp/upload/event_category/202207/d41bf52335850365b95b42d966072df8.jpg",
+    "background": "南幌の湖畔を身近に利用できる公園。キャンプと水辺の散歩で過ごし方を選べます。",
+    "features": "湖岸に沿う地形と、キャンプ区画の開けた草地が水面を見渡す視点をつくります。",
+    "walk": [
+      "駐車場から利用案内へ",
+      "湖の見える公開区間を往復",
+      "キャンプの受付は利用者のみ"
+    ],
+    "photoTip": "湖岸の安全な通路から低い位置で水面と対岸を撮ります。",
+    "extraTip": "設営中のテントや釣り場に近づきすぎず、散歩で使える区画を確認します。",
+    "managementSource": "https://www.town.nanporo.hokkaido.jp/facility/parks/"
   },
   {
     "slug": "nanporo-onsen",
@@ -477,7 +787,17 @@
     "image": "/images/nearby/nanporo-onsen.webp",
     "photoSource": "https://www.town.nanporo.hokkaido.jp/tourism/lodging/nanporo-hotspring/",
     "visit": "日帰りの浴場かホテル棟の専用サウナかを決めてから、目的に合う利用案内を読んで受付へ進みます。",
-    "imageOriginal": "https://www.town.nanporo.hokkaido.jp/files/2024/12/image.png"
+    "imageOriginal": "https://www.town.nanporo.hokkaido.jp/files/2024/12/image.png",
+    "background": "南幌の温浴・宿泊施設として、田園や公園を巡った後の休憩に利用できます。",
+    "features": "日帰り棟とホテル棟で設備が分かれているため、目的の浴場やサウナの位置が見学前のポイントです。",
+    "walk": [
+      "利用する棟を決める",
+      "該当する受付へ",
+      "入浴・休憩を終えて駐車場へ"
+    ],
+    "photoTip": "施設の看板と外観は玄関側で撮影。入浴中の撮影は控えます。",
+    "extraTip": "サウナを目的にする日は、日帰り入浴と利用条件や料金が別である点を確認します。",
+    "managementSource": "https://www.town.nanporo.hokkaido.jp/tourism/lodging/nanporo-hotspring/"
   },
   {
     "slug": "heidi-farm",
@@ -492,7 +812,17 @@
     "image": "/images/nearby/heidi-farm.webp",
     "photoSource": "https://naganuma-kanko.com/spot/27/",
     "visit": "親子で回る日は、触れ合い体験の時刻を先に選びます。待ち時間には入口寄りの動物を見て無理なく戻れます。",
-    "imageOriginal": "https://naganuma-kanko.com/cms/wp-content/uploads/2024/06/dbbed365003bf61eea7290b942c42244-1024x637.jpg"
+    "imageOriginal": "https://naganuma-kanko.com/cms/wp-content/uploads/2024/06/dbbed365003bf61eea7290b942c42244-1024x637.jpg",
+    "background": "長沼の丘陵で家畜や牧場の仕事に親しめる観光牧場。展示と体験を組み合わせて回れます。",
+    "features": "飼育柵や小屋の周囲では、動物が食べる様子や休む場所の違いを柵の外から観察できます。",
+    "walk": [
+      "受付で体験時刻を確認",
+      "近い動物区画から見学",
+      "予約した体験へ"
+    ],
+    "photoTip": "柵の外から動物と牧草地を撮り、フラッシュは控えます。",
+    "extraTip": "ふれあいはスタッフの案内に従い、餌を与えられる場所と時間を確認します。",
+    "managementSource": "https://naganuma-kanko.com/spot/27/"
   },
   {
     "slug": "maoi-roadside-station",
@@ -507,7 +837,17 @@
     "image": "/images/nearby/maoi-roadside-station.webp",
     "photoSource": "https://naganuma-kanko.com/spot/48/",
     "visit": "農産品売り場では持ち帰る時間も考えて商品を選びます。食事をするなら混み始める前に受付時間を見ておきましょう。",
-    "imageOriginal": "https://naganuma-kanko.com/cms/wp-content/uploads/2019/02/041c8e89b678b46731ac2144bc87c2e7-1024x683.jpg"
+    "imageOriginal": "https://naganuma-kanko.com/cms/wp-content/uploads/2019/02/041c8e89b678b46731ac2144bc87c2e7-1024x683.jpg",
+    "background": "長沼の農産物や食を紹介する道の駅で、地域を巡る車旅の立ち寄り先です。",
+    "features": "正面の建物と農産物売り場の位置を把握すると、買い物と食事を効率よく回れます。",
+    "walk": [
+      "駐車場から館内案内へ",
+      "直売所で産地を確認",
+      "食事か休憩を追加"
+    ],
+    "photoTip": "正面歩道から建物の屋根と入口を撮影。車路には立ち止まりません。",
+    "extraTip": "生鮮品を買う日は帰路までの時間を考え、食事の受付を先に確認します。",
+    "managementSource": "https://naganuma-kanko.com/spot/48/"
   },
   {
     "slug": "kuriyama-park",
@@ -522,7 +862,17 @@
     "image": "/images/nearby/kuriyama-park.webp",
     "photoSource": "https://www.hokkaido-np.co.jp/article/1050286/",
     "visit": "短い訪問では動物園と周辺の園路を中心に。JRで戻る場合は閉園時刻に加え駅まで歩く時間も確保します。",
-    "imageOriginal": "https://static.hokkaido-np.co.jp/image/article/size1/d/8/3/2/d8324ed13f15e3246bafd5d0e205aea2_3.webp"
+    "imageOriginal": "https://static.hokkaido-np.co.jp/image/article/size1/d/8/3/2/d8324ed13f15e3246bafd5d0e205aea2_3.webp",
+    "background": "栗山町の丘陵に接する公園。散策に加え、園内のなかよし動物園など家族向けの施設があります。",
+    "features": "園路、芝生、動物園の区画が分かれているため、入口で園内の配置を把握して歩くと回りやすくなります。",
+    "walk": [
+      "入口の園内図を見る",
+      "なかよし動物園へ",
+      "近くの園路を短く散策して戻る"
+    ],
+    "photoTip": "園路側から芝生と斜面を広く撮り、動物を撮るときは柵の外から。",
+    "extraTip": "JRで往復するなら、動物園の公開時刻に加え栗山駅へ戻る時間を確保します。",
+    "managementSource": "https://www.town.kuriyama.hokkaido.jp/site/shisetsu/649.html"
   },
   {
     "slug": "kobayashi-brewery",
@@ -537,7 +887,17 @@
     "image": "/images/nearby/kobayashi-brewery.webp",
     "photoSource": "https://ameblo.jp/kazu-brue/entry-12923868934.html",
     "visit": "酒造りの資料を先に見てから売り場へ行くと、銘柄やラベルの背景が分かります。運転する人は持ち帰り用を選びます。",
-    "imageOriginal": "https://stat.ameba.jp/user_images/20250818/14/kazu-brue/d9/bb/j/o0640048015654525652.jpg"
+    "imageOriginal": "https://stat.ameba.jp/user_images/20250818/14/kazu-brue/d9/bb/j/o0640048015654525652.jpg",
+    "background": "栗山の小林酒造と銘柄「北の錦」に関わる資料を、実際の酒蔵がある場所でたどれます。",
+    "features": "記念館の入口や周囲の蔵の外観に注目し、地域の酒造りを支えた建物の並びを見ます。",
+    "walk": [
+      "北の錦記念館へ",
+      "公開展示を見学",
+      "売り場へ移動して銘柄を見比べる"
+    ],
+    "photoTip": "公開通路から記念館正面の看板と入口を撮り、製造区画には立ち入りません。",
+    "extraTip": "運転する人は試飲を控え、資料見学や持ち帰りの買い物を楽しめます。",
+    "managementSource": "https://www.town.kuriyama.hokkaido.jp/soshiki/53/64.html"
   },
   {
     "slug": "housui-winery",
@@ -552,20 +912,40 @@
     "image": "/images/nearby/housui-winery.webp",
     "photoSource": "https://kurashigoto.hokkaido.jp/konomachi/20180717100000.php",
     "visit": "直売所で品種を見比べた後、建物の外から赤い屋根と丘を眺めます。季節営業の売店は本館と開店日が異なります。",
-    "imageOriginal": "https://kurashigoto.hokkaido.jp/image/housuiwinery_kigyou11.jpg"
+    "imageOriginal": "https://kurashigoto.hokkaido.jp/image/housuiwinery_kigyou11.jpg",
+    "background": "岩見沢の気候を生かしたブドウ栽培とワイン造りを、産地に近い直売所で知ることができます。",
+    "features": "赤い屋根の建物と斜面のブドウ畑を見比べると、醸造・販売の場と栽培地の近さが分かります。",
+    "walk": [
+      "直売所の入口へ",
+      "品種と産地表示を読む",
+      "公開側から丘と外観を眺める"
+    ],
+    "photoTip": "建物前の公開スペースから赤い屋根と丘を重ね、ブドウ畑の作業区域には入りません。",
+    "extraTip": "冬の定休日と季節営業の売店の開店日は別に確認します。",
+    "managementSource": "https://www.housui-winery.co.jp/"
   },
   {
     "slug": "tappu-onsen",
     "name": "しんしのつ温泉 たっぷの湯",
     "area": "新篠津村",
     "street": "第45線北2番地",
-    "operator": "新篠津村（施設案内）",
+    "operator": "新篠津開発株式会社（指定管理）",
     "summary": "しのつ湖畔の日帰り温泉・宿泊施設。現在は大規模改修による休館期間です。",
     "access": "公園と道の駅に隣接。工事区域には入らず現地の案内に従います。",
     "practical": "休館中は入浴・宿泊不可。再開予定は公式案内を参照",
     "source": "https://tappunoyuonsen.com/",
     "image": "/images/nearby/tappu-onsen.webp",
     "visit": "休館中は工事区画の外を歩き、入浴を組み合わせる日は当別や岩見沢の温泉を目的地として別に設定します。",
-    "imageOriginal": "https://www.tappunoyuonsen.com/assets/images/top_img01.jpg"
+    "imageOriginal": "https://www.tappunoyuonsen.com/assets/images/top_img01.jpg",
+    "background": "しのつ湖畔の温泉と宿泊の拠点として、キャンプや冬のワカサギ釣りと組み合わせて利用されてきました。",
+    "features": "湖畔に沿って温泉、宿泊、周辺施設が集まる配置が特徴です。改修中は立入可能な範囲を現地で確認します。",
+    "walk": [
+      "公園側で工事案内を読む",
+      "通行可能な湖畔経路を選ぶ",
+      "温泉は別施設と組み合わせる"
+    ],
+    "photoTip": "工事柵の外の公開通路から湖畔側の景色を撮ります。掲載写真は改修前の施設です。",
+    "extraTip": "休館中は入浴と宿泊ができないため、再開予定を公式のお知らせで確認します。",
+    "managementSource": "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00003114.html"
   }
 ]
