@@ -1,6 +1,9 @@
 import type { APIRoute } from 'astro';
+import destinations from '@/data/nearby.json';
 
-const pages = ['', 'park/', 'lake/', 'season/', 'access/', 'food/', 'around/', 'memory-card/', 'privacy/'];
+export const prerender = true;
+
+const pages = ['', 'park/', 'lake/', 'season/', 'access/', 'food/', 'around/', 'memory-card/', 'privacy/', ...destinations.map(({ slug }) => `around/${slug}/`)];
 
 export const GET: APIRoute = ({ site }) => {
   const base = site ?? new URL('https://shinotsupark.com');

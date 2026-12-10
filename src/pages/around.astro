@@ -2,7 +2,13 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import OnsenClosure from '@/components/OnsenClosure.astro';
+import destinations from '@/data/nearby.json';
 import { nearbySpots } from '@/data/site';
+const areas = [...new Set(destinations.map(({ area }) => area))];
+const featuredSlugs = [
+  'tappu-onsen', 'shinshinotsu-roadside-station', 'observatory',
+  'miyajima-numa', 'iwamizawa-rose-garden', 'housui-winery',
+];
 ---
 <BaseLayout title="周辺観光・道の駅・たっぷの湯" description="しのつ公園周辺のおすすめ観光スポット。隣接する「道の駅 しんしのつ」や温泉「たっぷの湯」、天文台、グルメ・ランチ情報をご案内。" image="/images/shinotsu-sky.webp">
   <PageHero eyebrow="AROUND SHINOTSU" title="湖畔から、空知の風景へ。" description="公園に隣接する温泉と道の駅、村内の天文台、少し足を伸ばして自然・花・ワインへ。移動を詰め込みすぎず、テーマをひとつ選ぶのがおすすめです。" image="/images/shinotsu-sky.webp" imageAlt="新篠津村の広い青空" />
@@ -17,7 +23,7 @@ import { nearbySpots } from '@/data/site';
           <div class="relative">
             <div class="flex items-center justify-between gap-4"><span class="text-[.65rem] font-bold tracking-[.15em] text-[var(--lake-deep)]">{spot.tag}</span><span class="text-[.65rem] text-[var(--ink-soft)]">{spot.distance}</span></div>
             <div class="mt-8 h-px w-12 bg-[var(--lake)]"></div>
-            <h2 class="mt-5 font-serif text-2xl">{spot.name}</h2>
+            <h2 class="mt-5 font-serif text-2xl"><a class="hover:underline" href={`/around/${featuredSlugs[i]}/`}>{spot.name}</a></h2>
             <p class="mt-4 text-sm leading-7 text-[var(--ink-soft)]">{spot.description}</p>
           </div>
         </article>
@@ -35,5 +41,24 @@ import { nearbySpots } from '@/data/site';
         ].map(([t,r,d],i) => <article class="rounded-2xl border border-[var(--line)] bg-white/60 p-7"><p class="font-serif text-3xl text-[var(--lake-deep)]">0{i+1}</p><h3 class="mt-6 font-serif text-2xl">{t}</h3><p class="mt-4 text-sm font-semibold leading-7">{r}</p><p class="mt-3 text-xs leading-6 text-[var(--ink-soft)]">{d}</p></article>)}
       </div>
     </div>
+  </section>
+  <section class="container-shell section-space" aria-labelledby="destinations">
+    <h2 id="destinations" class="display-title text-4xl">市町村別の周辺スポット</h2>
+    <nav class="mt-6 flex flex-wrap gap-3" aria-label="エリアから探す">
+      {areas.map((area, index) => <a class="btn-secondary" href={`#area-${index + 1}`}>{area}</a>)}
+    </nav>
+    {areas.map((area, index) => (
+      <section class="mt-10" id={`area-${index + 1}`}>
+        <h3 class="font-serif text-2xl">{area}</h3>
+        <ul class="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {destinations.filter((spot) => spot.area === area).map((spot) => (
+            <li class="rounded-2xl border border-[var(--line)] bg-white/55 p-5">
+              <h4 class="text-lg font-semibold"><a class="underline underline-offset-4" href={`/around/${spot.slug}/`}>{spot.name}</a></h4>
+              <p class="mt-2 text-sm leading-7 text-[var(--ink-soft)]">{spot.summary}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
   </section>
 </BaseLayout>

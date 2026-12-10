@@ -7,7 +7,7 @@ const site = process.env.PUBLIC_SITE_URL || 'https://shinotsupark.com';
 export default defineConfig({
   site,
   output: 'server',
-  adapter: cloudflare(),
+  adapter: cloudflare({ prerenderEnvironment: 'node' }),
   trailingSlash: 'always',
   vite: {
     plugins: [tailwindcss()],

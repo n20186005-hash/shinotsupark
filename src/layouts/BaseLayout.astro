@@ -10,6 +10,7 @@ interface Props {
   image?: string;
   noindex?: boolean;
   extraJsonLd?: object[];
+  includeParkSchema?: boolean;
 }
 const {
   title = site.name,
@@ -17,6 +18,7 @@ const {
   image = '/images/shinotsu-overview.webp',
   noindex = false,
   extraJsonLd = [],
+  includeParkSchema = true,
 } = Astro.props;
 const fullTitle = title === site.name ? `${site.name}｜北海道・新篠津村の湖畔ガイド` : `${title}｜${site.name}`;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin);
@@ -63,7 +65,7 @@ const jsonLd = {
     <meta property="og:image" content={ogImage} />
     <meta name="twitter:card" content="summary_large_image" />
     <title>{fullTitle}</title>
-    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
+    {includeParkSchema && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>}
     {extraJsonLd.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)}></script>)}
     <script async src={`https://www.googletagmanager.com/gtag/js?id=${site.gaId}`}></script>
     <script is:inline define:vars={{ gaId: site.gaId }}>
