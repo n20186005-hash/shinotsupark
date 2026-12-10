@@ -17,6 +17,7 @@ const mapName = spot.name.replace('（月形町）', '');
 const query = encodeURIComponent(`${mapName} ${location}`);
 const map = `https://www.google.com/maps/search/?api=1&query=${query}`;
 const directions = `https://www.google.com/maps/dir/?api=1&destination=${query}`;
+const fromShinotsu = `${directions}&origin=${encodeURIComponent('しのつ公園 北海道新篠津村')}`;
 const related = destinations.filter((entry) => entry.area === spot.area && entry.slug !== spot.slug).slice(0, 3);
 const attraction = {
   '@context': 'https://schema.org',
@@ -47,11 +48,20 @@ const breadcrumbs = {
     <span aria-hidden="true"> / </span>
     <span aria-current="page">{spot.name}</span>
   </nav>
-  <PageHero eyebrow={spot.area} title={spot.name} description={spot.summary} image={spot.image} imageAlt={spot.name} />
-  <div class="container-shell mt-4 flex flex-wrap items-center gap-4">
-    <a class="btn-primary" href={map}>{mapName}を地図で見る</a>
+  <PageHero eyebrow={spot.area} title={spot.name} description={spot.tagline} image={spot.image} imageAlt={spot.name}>
+    <p class="mt-4 text-sm leading-7"><strong>営業・公開：</strong>{spot.hours}</p>
+    <div class="mt-4 flex flex-wrap items-center gap-4">
+      <a class="btn-primary" href={map}>{mapName}を地図で見る</a>
+      <a class="text-sm underline underline-offset-4" href={map}>Google マップの評価・口コミ</a>
+    </div>
+  </PageHero>
+  <div class="container-shell mt-4">
     <a class="text-sm underline underline-offset-4" href={spot.photoSource ?? spot.source}>写真の出典</a>
   </div>
+  <section class="container-shell pt-8">
+    <h2 class="display-title text-3xl">{spot.name}を訪ねる</h2>
+    <p class="lead-text mt-4 max-w-3xl">{spot.summary}</p>
+  </section>
   <section class="container-shell pt-10 md:pt-14" aria-labelledby="about-spot">
     <div class="rounded-2xl border border-[var(--line)] bg-white/55 p-6 md:p-9">
       <h2 id="about-spot" class="display-title text-3xl">{spot.name}について</h2>
@@ -60,29 +70,53 @@ const breadcrumbs = {
       <a class="mt-4 inline-block text-sm underline underline-offset-4" href={spot.managementSource}>管理・利用案内の出典</a>
     </div>
   </section>
-  <div class="container-shell section-space grid gap-8 lg:grid-cols-[1fr_1.25fr]">
-    <section class="self-start rounded-2xl border border-[var(--line)] bg-white/55 p-7">
-      <h2 class="display-title text-3xl">基本情報</h2>
-      <dl class="mt-5 divide-y divide-[var(--line)]">
-        {[
-          ['所在地', location],
-          ['管理・運営／案内窓口', spot.operator],
-          ['営業時間・料金', spot.practical],
-        ].map(([label, value]) => (
-          <div class="py-3">
-            <dt class="text-xs font-bold text-[var(--lake-deep)]">{label}</dt>
-            <dd class="mt-1 text-sm leading-7">{value}</dd>
-          </div>
-        ))}
-      </dl>
-      <a class="btn-secondary mt-4" href={spot.source}>施設・地域の利用案内</a>
-    </section>
+  <div class="container-shell section-space grid gap-10 lg:grid-cols-[1fr_1.25fr]">
+    <div class="space-y-8">
+      <section class="rounded-2xl border border-[var(--line)] bg-white/55 p-7">
+        <h2 class="display-title text-3xl">基本情報</h2>
+        <table class="mt-5 w-full border-collapse text-left text-sm leading-7">
+          <tbody class="divide-y divide-[var(--line)]">
+            {[
+              ['名称', spot.name],
+              ['施設の種類', spot.category],
+              ['所在地', location],
+              ['管理・運営／案内窓口', spot.operator],
+              ['営業・公開の概要', spot.practical],
+            ].map(([label, value]) => (
+              <tr>
+                <th scope="row" class="py-3 pr-4 align-top font-bold text-[var(--lake-deep)]">{label}</th>
+                <td class="py-3 align-top">{value}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <a class="btn-secondary mt-4" href={spot.source}>施設・地域の利用案内</a>
+      </section>
+      <section>
+        <h2 class="display-title text-3xl">開館・営業時間</h2>
+        <p class="lead-text mt-4">{spot.hours}</p>
+      </section>
+      <section>
+        <h2 class="display-title text-3xl">入場料・利用料金</h2>
+        <p class="lead-text mt-4">{spot.fees}</p>
+      </section>
+      <section>
+        <h2 class="display-title text-3xl">交通手段</h2>
+        <p class="lead-text mt-4">{spot.access}</p>
+        <div class="mt-4 flex flex-wrap gap-3">
+          <a class="btn-secondary" href={fromShinotsu}>しのつ公園からの経路</a>
+          <a class="btn-secondary" href={`${directions}&travelmode=transit`}>公共交通の経路を検索</a>
+        </div>
+      </section>
+    </div>
     <div class="space-y-9">
       <section>
-        <h2 class="display-title text-3xl">見どころと回り方</h2>
+        <h2 class="display-title text-3xl">見どころと体験</h2>
         <p class="lead-text mt-4">{spot.features}</p>
-        <p class="mt-4 leading-7">{spot.visit}</p>
-        <p class="mt-3 leading-7">{spot.extraTip}</p>
+      </section>
+      <section>
+        <h2 class="display-title text-3xl">おすすめの過ごし方</h2>
+        <p class="lead-text mt-4">{spot.visit}</p>
       </section>
       <section>
         <h2 class="display-title text-3xl">歩いて回る順番</h2>
@@ -91,13 +125,16 @@ const breadcrumbs = {
         </ol>
       </section>
       <section>
+        <h2 class="display-title text-3xl">訪問前に知っておきたいこと</h2>
+        <p class="lead-text mt-4">{spot.extraTip}</p>
+      </section>
+      <section>
         <h2 class="display-title text-3xl">写真を撮るなら</h2>
         <p class="lead-text mt-4">{spot.photoTip}</p>
       </section>
       <section>
-        <h2 class="display-title text-3xl">交通案内</h2>
-        <p class="lead-text mt-4">{spot.access}</p>
-        <a class="btn-secondary mt-4" href={directions}>{mapName}までの経路を検索</a>
+        <h2 class="display-title text-3xl">宿泊の組み立て方</h2>
+        <p class="lead-text mt-4">{spot.stay}</p>
       </section>
       <section>
         <h2 class="display-title text-3xl">訪問者の評価・口コミ</h2>
@@ -105,12 +142,23 @@ const breadcrumbs = {
         <a class="btn-secondary mt-4" href={map}>評価と口コミを見る</a>
       </section>
       <section>
+        <h2 class="display-title text-3xl">住所と地図</h2>
+        <p class="lead-text mt-4">{location}</p>
+        <div class="mt-4 flex flex-wrap gap-3">
+          <a class="btn-secondary" href={map}>{mapName}を地図で見る</a>
+          <a class="btn-secondary" href={directions}>{mapName}までの経路を検索</a>
+        </div>
+      </section>
+      <section>
         <h2 class="display-title text-3xl">よくある質問</h2>
         {[
           ['まずどこから回るとよいですか？', spot.walk.join(' → ')],
           ['訪問前に確認しておくことは？', spot.extraTip],
           ['写真はどこから撮るとよいですか？', spot.photoTip],
-          ['営業日・料金はどこで分かりますか？', spot.practical],
+          ['開館日と利用できる時間は？', spot.hours],
+          ['入場や現地での体験に料金はかかりますか？', spot.fees],
+          ['公共交通や車で行くには？', spot.access],
+          ['一泊して回るならどのエリアが便利ですか？', spot.stay],
           ['利用についての問い合わせ先は？', spot.operator],
         ].map(([question, answer]) => (
           <details class="mt-3 rounded-xl border border-[var(--line)] bg-white/55 p-4">
@@ -121,12 +169,11 @@ const breadcrumbs = {
       </section>
     </div>
   </div>
-  {related.length > 0 && (
     <section class="container-shell pb-14">
-      <h2 class="display-title text-3xl">{spot.area}の周辺スポット</h2>
+      <h2 class="display-title text-3xl">周辺スポットをもっと見る</h2>
       <ul class="mt-5 flex flex-wrap gap-4">
+        <li><a class="btn-primary" href="/around/">周辺スポット一覧</a></li>
         {related.map((entry) => <li><a class="btn-secondary" href={`/around/${entry.slug}/`}>{entry.name}</a></li>)}
       </ul>
     </section>
-  )}
 </BaseLayout>

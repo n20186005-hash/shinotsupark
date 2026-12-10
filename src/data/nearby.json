@@ -22,7 +22,12 @@
     ],
     "photoTip": "観察前の明るい時間に、公開入口側から観測室と空を一緒に収めます。",
     "extraTip": "夜の観察中はスマートフォンの画面を暗くし、照明や撮影は係員の指示に従います。",
-    "managementSource": "https://www.vill.shinshinotsu.hokkaido.jp/stargazing/detail/00003500.html"
+    "managementSource": "https://www.vill.shinshinotsu.hokkaido.jp/stargazing/detail/00003500.html",
+    "category": "天文台",
+    "tagline": "田園の空を50cmの望遠鏡で見る",
+    "hours": "4月〜11月に公開。12月〜3月は冬季休館。昼間・夜間の公開日は開館カレンダーで確認できます。",
+    "fees": "昼間の一般公開は無料。夜間や予約利用は区分別の料金がかかります。",
+    "stay": "夜間観察のあとは新篠津村内で宿を取るか、岩見沢へ車で戻る行程を組むと移動をまとめられます。"
   },
   {
     "slug": "farmers-market",
@@ -47,7 +52,12 @@
     ],
     "photoTip": "売り場の外から看板と軒先を撮ります。店内や商品を撮る場合は売り場の案内に従います。",
     "extraTip": "遠方へ帰る日は生鮮品を最後に選び、持ち歩き時間を短くすると便利です。",
-    "managementSource": "https://www.vill.shinshinotsu.hokkaido.jp/visit/detail/00002501.html"
+    "managementSource": "https://www.vill.shinshinotsu.hokkaido.jp/visit/detail/00002501.html",
+    "category": "農産物直売所",
+    "tagline": "新篠津の米と旬の野菜を選ぶ湖畔の市場",
+    "hours": "季節営業。村の案内では開館時間は9:00〜17:00です。",
+    "fees": "商品ごとの支払いです。米や加工品は容量と持ち帰り方法を見て選べます。",
+    "stay": "湖畔を朝から歩くなら新篠津、公共交通で移動するならJR岩見沢駅周辺が行程を組みやすい拠点です。"
   },
   {
     "slug": "shinshinotsu-roadside-station",
@@ -72,7 +82,12 @@
     ],
     "photoTip": "工事柵の外から道の駅のサインを撮り、湖畔の写真は別に撮ると場所が伝わります。",
     "extraTip": "スタンプが目的の日は、到着前に臨時押印場所と利用時間を確認します。",
-    "managementSource": "https://www.vill.shinshinotsu.hokkaido.jp/visit/detail/00002500.html"
+    "managementSource": "https://www.vill.shinshinotsu.hokkaido.jp/visit/detail/00002500.html",
+    "category": "道の駅",
+    "tagline": "しのつ湖畔で休憩するドライブ拠点",
+    "hours": "改修期間中は村の案内で利用できる施設と臨時スタンプ設置場所を確認できます。",
+    "fees": "売店・飲食店は商品別の料金。改修中の営業状況は各施設の案内を参照してください。",
+    "stay": "隣接するたっぷの湯は改修休館中です。宿泊は村内の営業施設か岩見沢市街で手配すると翌日の移動を決めやすくなります。"
   },
   {
     "slug": "tobetsu-roadside-station",
@@ -97,7 +112,12 @@
     ],
     "photoTip": "駐車車両の通路を避け、正面歩道から屋根の輪郭が入る位置を選びます。",
     "extraTip": "短い休憩では買い物と食事のどちらか一方を先に決めると時間を管理しやすくなります。",
-    "managementSource": "https://tobest.co.jp/contacts/"
+    "managementSource": "https://tobest.co.jp/contacts/",
+    "category": "道の駅",
+    "tagline": "北欧風の屋根の下で当別の食を探す",
+    "hours": "売店と飲食店で営業時間が異なります。昼食の受付終了時刻は店舗ごとの案内に掲載されています。",
+    "fees": "入館無料。食事や農産物は各店舗で支払います。",
+    "stay": "鉄道で回るなら札幌側に滞在し、ロイズタウン駅からの往復をまとめる行程が組めます。"
   },
   {
     "slug": "date-museum",
@@ -122,7 +142,12 @@
     ],
     "photoTip": "公開通路から別館を斜めに撮ると、屋根と入口の奥行きが分かります。",
     "extraTip": "両館を見たい場合は、町の案内で希望日の公開時間を先にそろえて確認します。",
-    "managementSource": "https://kanko-tobetsu.jp/gallery/%E5%BD%93%E5%88%A5%E4%BC%8A%E9%81%94%E8%A8%98%E5%BF%B5%E9%A4%A8%E3%83%BB%E4%BC%8A%E9%81%94%E9%82%B8%E5%88%A5%E9%A4%A8/"
+    "managementSource": "https://kanko-tobetsu.jp/gallery/%E5%BD%93%E5%88%A5%E4%BC%8A%E9%81%94%E8%A8%98%E5%BF%B5%E9%A4%A8%E3%83%BB%E4%BC%8A%E9%81%94%E9%82%B8%E5%88%A5%E9%A4%A8/",
+    "category": "郷土資料館",
+    "tagline": "伊達家の資料と邸宅で当別の開拓史をたどる",
+    "hours": "季節開館。月曜休館で、祝日の場合は翌日休館。冬期間は閉館します。",
+    "fees": "観覧無料。記念館と別館の公開日は町の案内を参照してください。",
+    "stay": "当別駅を起点にする場合は、札幌方面への帰りの列車に合わせて宿泊地を選べます。"
   },
   {
     "slug": "sweden-center",
@@ -147,7 +172,12 @@
     ],
     "photoTip": "住宅地の敷地を避け、施設の公開側から屋根と窓枠が見える位置を選びます。",
     "extraTip": "工芸体験が目的なら、開催日時と申込方法を先に照合します。",
-    "managementSource": "https://kanko-tobetsu.jp/gallery/%E4%B8%80%E8%88%AC%E8%B2%A1%E5%9B%A3%E6%B3%95%E4%BA%BA-%E3%82%B9%E3%82%A6%E3%82%A7%E3%83%BC%E3%83%87%E3%83%B3%E4%BA%A4%E6%B5%81%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/"
+    "managementSource": "https://kanko-tobetsu.jp/gallery/%E4%B8%80%E8%88%AC%E8%B2%A1%E5%9B%A3%E6%B3%95%E4%BA%BA-%E3%82%B9%E3%82%A6%E3%82%A7%E3%83%BC%E3%83%87%E3%83%B3%E4%BA%A4%E6%B5%81%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/",
+    "category": "文化交流施設",
+    "tagline": "当別とスウェーデンをつなぐ工芸の拠点",
+    "hours": "火曜休館。展示公開時間と工芸体験の開催日を分けて確認してください。",
+    "fees": "工芸体験はプログラムごとの料金。希望する体験の案内から参加方法を確認できます。",
+    "stay": "当別駅周辺または札幌に宿を取り、スウェーデンヒルズへの往復を日中にまとめられます。"
   },
   {
     "slug": "futomi-onsen",
@@ -172,7 +202,12 @@
     ],
     "photoTip": "外観は歩行者用の入口から撮影。浴場や脱衣所での撮影は控えます。",
     "extraTip": "日帰り列車を使う日は、入浴後の着替え時間を含めて帰りの列車を決めます。",
-    "managementSource": "https://kanko-tobetsu.jp/gallery/%E5%8C%97%E6%B5%B7%E9%81%93-%E3%81%B5%E3%81%A8%E3%81%BF%E9%8A%98%E6%B3%89-%E4%B8%87%E8%91%89%E3%81%AE%E6%B9%AF/"
+    "managementSource": "https://kanko-tobetsu.jp/gallery/%E5%8C%97%E6%B5%B7%E9%81%93-%E3%81%B5%E3%81%A8%E3%81%BF%E9%8A%98%E6%B3%89-%E4%B8%87%E8%91%89%E3%81%AE%E6%B9%AF/",
+    "category": "温浴施設",
+    "tagline": "太美で入浴と休憩を一度に",
+    "hours": "浴場・食事処・休憩施設は利用時間が異なります。日帰り受付は施設の営業時間表を確認してください。",
+    "fees": "年齢、利用時間帯、入館プランで料金が分かれます。",
+    "stay": "太美で夜まで過ごす場合は、館内の滞在プランとJR太美駅の夜の列車を先に確認して行程を決めます。"
   },
   {
     "slug": "kamuishiri-forest",
@@ -197,7 +232,12 @@
     ],
     "photoTip": "管理棟近くの開けた場所から森の縁を広く取り、登山道では立ち止まれる場所を選びます。",
     "extraTip": "散策と登山では装備と行程を分け、出発前に地区の通行情報を確認します。",
-    "managementSource": "https://dominno-mori.org/contact/"
+    "managementSource": "https://dominno-mori.org/contact/",
+    "category": "森林レクリエーション施設",
+    "tagline": "神居尻の森を管理棟から歩く",
+    "hours": "開園時間は9:30〜16:30。神居尻地区の季節開園日と歩道の通行情報を公式案内で確認してください。",
+    "fees": "宿泊施設や体験は利用区分ごとに料金が設定されています。",
+    "stay": "森に長く滞在する場合は地区内の宿泊施設を予約し、短い散策なら当別市街方面に戻る計画が立てられます。"
   },
   {
     "slug": "kabato-museum",
@@ -222,7 +262,12 @@
     ],
     "photoTip": "公開通路から旧本庁舎の正面を撮ると、玄関の位置と屋根の形が伝わります。館内は掲示に従います。",
     "extraTip": "皆楽公園も巡るなら、閉館時刻のある博物館を先に訪れます。",
-    "managementSource": "https://hokkaido-digital-museum.jp/facility/tsukigata_kabato/"
+    "managementSource": "https://hokkaido-digital-museum.jp/facility/tsukigata_kabato/",
+    "category": "歴史博物館",
+    "tagline": "旧集治監の建物と資料で月形の歴史を読む",
+    "hours": "季節開館で冬季は休館。開館時間・休館日は施設案内に掲載されています。",
+    "fees": "入館有料。一般と児童・生徒の区分は施設の料金表を参照してください。",
+    "stay": "月形で水辺も巡るなら皆楽公園側に滞在をまとめ、鉄道を使う旅なら岩見沢を拠点にできます。"
   },
   {
     "slug": "kairaku-park",
@@ -247,7 +292,12 @@
     ],
     "photoTip": "橋を横から見渡せる公開通路に立ち、水面の反射も画面に入れます。",
     "extraTip": "キャンプ区画と散歩の通路を分けて歩き、閉園情報を確認してから出発します。",
-    "managementSource": "https://kairakukoen.com/"
+    "managementSource": "https://kairakukoen.com/",
+    "category": "湖畔公園・キャンプ場",
+    "tagline": "赤い橋を眺めて歩く月形の水辺",
+    "hours": "季節開園。春は雪解けに合わせて開園日が決まり、キャンプの受付時間は公式案内に掲載されます。",
+    "fees": "キャンプ・貸出・各種設備の利用には個別の料金があります。",
+    "stay": "湖畔で夜を過ごすなら公園のキャンプ利用を検討し、寝具のある滞在なら月形町内の宿泊施設を探せます。"
   },
   {
     "slug": "tsukigata-maruyama",
@@ -272,7 +322,12 @@
     ],
     "photoTip": "展望台の手すり内から町を広く撮り、林では公開通路から幹の列を奥へ入れます。",
     "extraTip": "雨や雪解けで足元が悪い日は、展望台へ向かう区間だけに絞ります。",
-    "managementSource": "https://www.town.tsukigata.hokkaido.jp/page/1099.html"
+    "managementSource": "https://www.town.tsukigata.hokkaido.jp/page/1099.html",
+    "category": "展望公園",
+    "tagline": "スギ林の先から月形の街並みを見渡す",
+    "hours": "積雪時は町の案内で進入路の通行状況を確認し、展望台と林を日中に回ります。",
+    "fees": "屋外の展望と散策が中心の公園です。催事に参加する際は主催者側の案内を参照してください。",
+    "stay": "月形樺戸博物館も巡るなら町内、翌朝にJRを利用するなら岩見沢を拠点にすると移動しやすくなります。"
   },
   {
     "slug": "gyokusenkan",
@@ -297,7 +352,12 @@
     ],
     "photoTip": "対岸の通路から太鼓橋と茶室を望み、風の弱い日は池の反射を入れます。",
     "extraTip": "茶室の利用と庭の散策では条件が異なるため、入室を希望する場合は管理者案内を確認します。",
-    "managementSource": "https://www.gyokusenkan.jp/office.html"
+    "managementSource": "https://www.gyokusenkan.jp/office.html",
+    "category": "日本庭園",
+    "tagline": "心字池と太鼓橋に旧温泉旅館の面影を探す",
+    "hours": "開園日と閉門時刻は管理者案内を参照。茶室を予約する場合は公園の開園時間と分けて確認します。",
+    "fees": "庭園の入園は無料。茶室利用は有料です。",
+    "stay": "バラ園や岩見沢市街も回る場合は、岩見沢駅周辺に宿を取ると夕食と翌朝の交通をまとめやすくなります。"
   },
   {
     "slug": "iwamizawa-rose-garden",
@@ -322,7 +382,12 @@
     ],
     "photoTip": "通路に立ち、前景の花と奥の花壇を一緒に撮ると園内の広がりが伝わります。",
     "extraTip": "花期には天気と開花情報を確認し、香りを見る日と屋内展示を中心にする日を選べます。",
-    "managementSource": "https://www.city.iwamizawa.hokkaido.jp/soshiki/koenryokuchikankyoka/iwamizawashi_shokai/1/3/4365.html"
+    "managementSource": "https://www.city.iwamizawa.hokkaido.jp/soshiki/koenryokuchikankyoka/iwamizawashi_shokai/1/3/4365.html",
+    "category": "バラ園・屋内展示",
+    "tagline": "北国のバラとハマナスを季節ごとに比べる",
+    "hours": "2026年4月以降は原則水曜休園。大型連休・ローズフェスタ期間は例外です。",
+    "fees": "屋外バラ園は入園無料。室内公園色彩館の利用条件は別案内です。",
+    "stay": "朝の庭園を歩くなら岩見沢駅周辺に滞在し、当日のバスや車で志文方面へ向かう行程が組めます。"
   },
   {
     "slug": "hokkaido-greenland",
@@ -347,7 +412,12 @@
     ],
     "photoTip": "歩行者通路から観覧車の円とゲート周辺を一緒に撮ります。",
     "extraTip": "子どもと行く場合は入園前に身長条件を確認し、全員で乗れる遊具を決めておきます。",
-    "managementSource": "https://www.h-greenland.com/"
+    "managementSource": "https://www.h-greenland.com/",
+    "category": "遊園地",
+    "tagline": "大観覧車を目印に志文の遊園地を回る",
+    "hours": "季節営業。営業日と遊具の運行時間は公式カレンダーで確認できます。",
+    "fees": "入園券と遊具利用券があります。利用する遊具に合わせて券種を選びます。",
+    "stay": "閉園まで遊ぶ場合は岩見沢市街の宿を拠点に。遊園地から宿への帰路を入園前に決めておくと移動を見積もれます。"
   },
   {
     "slug": "ayame-park",
@@ -372,7 +442,12 @@
     ],
     "photoTip": "花壇に入らず、通路から手前の花に焦点を合わせ、背景に花の列を入れます。",
     "extraTip": "開花時期には花壇の通路に人が集まるため、撮影は短時間で切り上げます。",
-    "managementSource": "https://www.city.iwamizawa.hokkaido.jp/soshiki/koenryokuchikankyoka/iwamizawashi_shokai/1/3/3767.html"
+    "managementSource": "https://www.city.iwamizawa.hokkaido.jp/soshiki/koenryokuchikankyoka/iwamizawashi_shokai/1/3/3767.html",
+    "category": "花の公園",
+    "tagline": "アヤメ類の花色と模様を通路から見比べる",
+    "hours": "開花期は岩見沢市の開花案内を確認し、花壇の通路は日中に歩きます。",
+    "fees": "屋外の花壇観賞が中心です。催しに参加する場合はイベントの案内を参照してください。",
+    "stay": "あやめ公園と利根別の森を続けて回るなら、どちらにも移動しやすい岩見沢市街に滞在できます。"
   },
   {
     "slug": "kitamura-onsen",
@@ -397,7 +472,12 @@
     ],
     "photoTip": "玄関前の歩行スペースから外観を撮ります。浴場の撮影は控えます。",
     "extraTip": "到着が遅い日は終了時刻と最終受付を分けて確認します。",
-    "managementSource": "https://www.city.iwamizawa.hokkaido.jp/kanko/tomaru/8895.html"
+    "managementSource": "https://www.city.iwamizawa.hokkaido.jp/kanko/tomaru/8895.html",
+    "category": "温泉・宿泊施設",
+    "tagline": "北村の田園を巡ったあとに露天風呂へ",
+    "hours": "日帰り入浴の営業時間と最終受付は岩見沢市の施設案内を参照してください。",
+    "fees": "日帰り入浴は大人750円、小人350円。宿泊料金はプラン別です。",
+    "stay": "入浴後に長く移動したくない日は館内の宿泊を利用。翌朝JRに乗るなら岩見沢市街に戻る行程も組めます。"
   },
   {
     "slug": "tonebetsu-forest",
@@ -422,7 +502,12 @@
     ],
     "photoTip": "歩道の分岐手前から木立の奥行きを撮ります。植物を踏まない位置を選びます。",
     "extraTip": "散策前に歩道の通行情報を確認し、時間が短い日は入口から近い区間に絞ります。",
-    "managementSource": "https://iwamizawa-kankou.jp/facility_post/2927/"
+    "managementSource": "https://iwamizawa-kankou.jp/facility_post/2927/",
+    "category": "自然公園・散策路",
+    "tagline": "岩見沢市街の先で原生林に入る",
+    "hours": "ウォーキングセンターは季節で利用案内が分かれます。通行止めの有無を入口で確認してください。",
+    "fees": "基本は屋外の散策です。ガイドやイベントに参加する場合は主催者の案内に従ってください。",
+    "stay": "早朝から森を歩く日程なら岩見沢市街が拠点になります。木道や林道を歩く靴を宿へ持参します。"
   },
   {
     "slug": "machimura-farm",
@@ -447,7 +532,12 @@
     ],
     "photoTip": "敷地内の公開通路から牛舎を斜めに眺め、屋根と壁面を一緒に入れます。",
     "extraTip": "棟ごとの公開期間を確認し、閉館中の建物は公開通路から外観を見ます。",
-    "managementSource": "https://www.city.ebetsu.hokkaido.jp/soshiki/shogaigakushu/146446.html"
+    "managementSource": "https://www.city.ebetsu.hokkaido.jp/soshiki/shogaigakushu/146446.html",
+    "category": "酪農史跡・公開施設",
+    "tagline": "町村邸と牛舎に残る江別の酪農史",
+    "hours": "9:00〜17:00。月曜休館で祝休日の場合は直後の平日。第一牛舎・製酪室には冬期休館があります。",
+    "fees": "入館無料。公開棟の開閉は現地の案内に従って見学できます。",
+    "stay": "江別・野幌の文化施設をまとめて巡るなら駅周辺、翌日札幌方面へ向かうなら札幌側も拠点になります。"
   },
   {
     "slug": "ceramic-art-center",
@@ -472,7 +562,12 @@
     ],
     "photoTip": "外の公開通路から入口側の外観を撮ります。展示室での撮影は作品ごとの表示に従います。",
     "extraTip": "展示を見終える時刻と陶芸体験の受付を別に見積もります。",
-    "managementSource": "https://www.city.ebetsu.hokkaido.jp/site/ceramic/index.html"
+    "managementSource": "https://www.city.ebetsu.hokkaido.jp/site/ceramic/index.html",
+    "category": "陶芸・れんがの展示施設",
+    "tagline": "器と建築用れんがの素材を江別で見比べる",
+    "hours": "9:30〜17:00。展示室の最終入場16:30。休館日は市の月間案内を参照してください。",
+    "fees": "展示と陶芸体験は別に案内されています。体験の日は参加料と予約を先に確認してください。",
+    "stay": "野幌駅周辺に滞在するか、新札幌から日帰りで他の江別の資料館と組み合わせられます。"
   },
   {
     "slug": "tonden-museum",
@@ -497,7 +592,12 @@
     ],
     "photoTip": "門の外側の通行を妨げない位置から、門と玄関を正面に収めます。",
     "extraTip": "季節の公開日が限られるため、駅から歩く前に市の開館案内を確認します。",
-    "managementSource": "https://www.city.ebetsu.hokkaido.jp/site/kyouiku/3027.html"
+    "managementSource": "https://www.city.ebetsu.hokkaido.jp/site/kyouiku/3027.html",
+    "category": "歴史資料館",
+    "tagline": "野幌屯田兵第二中隊本部の建物を見学する",
+    "hours": "原則4月29日〜11月3日の土日祝に公開。最新の公開日は江別市の案内を参照してください。",
+    "fees": "観覧の手続きと利用案内は市の資料館ページにまとまっています。",
+    "stay": "野幌駅周辺を拠点にすれば、駅から資料館までの歩きと他の江別市内の施設の移動を分けられます。"
   },
   {
     "slug": "forest-visitor-center",
@@ -522,7 +622,12 @@
     ],
     "photoTip": "館の外から木立と建物を入れ、森では歩道上から葉や木肌を撮ります。",
     "extraTip": "野鳥や花を探す場合は、館内で最近の観察情報を見てから歩きます。",
-    "managementSource": "https://www.kaitaku.or.jp/nfpvc/info.htm"
+    "managementSource": "https://www.kaitaku.or.jp/nfpvc/info.htm",
+    "category": "自然学習施設",
+    "tagline": "大沢口で森の見どころと歩道を把握する",
+    "hours": "5〜9月は9:00〜17:00。10〜4月は9:30〜16:30。月曜休館が原則です。",
+    "fees": "入館無料。催しの参加条件はイベントごとの案内を確認してください。",
+    "stay": "野幌・新札幌を拠点にすると、森林公園と厚別の博物館を別日に分けて歩けます。"
   },
   {
     "slug": "hokkaido-museum",
@@ -547,7 +652,12 @@
     ],
     "photoTip": "正面の広場から入口と階段を広く撮ります。展示品の撮影は館内の表示を参照します。",
     "extraTip": "博物館と開拓の村を同日に見る際は、屋内展示と屋外散策の時間を別々に確保します。",
-    "managementSource": "https://hokkaido-digital-museum.jp/facility/hm/"
+    "managementSource": "https://hokkaido-digital-museum.jp/facility/hm/",
+    "category": "総合博物館",
+    "tagline": "自然史とアイヌ文化を一つの順路で学ぶ",
+    "hours": "閉館時刻は季節別。月曜休館が原則で、祝日等は直後の平日、年末年始は休館です。",
+    "fees": "総合展示と特別展で料金区分が異なります。総合展示は中学生以下・65歳以上が無料です。",
+    "stay": "開拓の村と同日に回るなら、新札幌駅周辺に宿を取るとバスの往復と滞在時間を組みやすくなります。"
   },
   {
     "slug": "historical-village",
@@ -572,7 +682,12 @@
     ],
     "photoTip": "公開路から八角塔と正面の窓列を撮り、通りでは建物が連なる方向に構えます。",
     "extraTip": "屋外を歩く距離が長くなるため、冬期の施設運行と閉村前の帰着時間を確認します。",
-    "managementSource": "https://www.kaitaku.or.jp/"
+    "managementSource": "https://www.kaitaku.or.jp/",
+    "category": "野外博物館",
+    "tagline": "移築建築を通りごとに巡る北海道の開拓集落",
+    "hours": "入場時間と休村日は季節別。屋外を歩く時間を確保できるよう最終入場から逆算します。",
+    "fees": "入場有料。年齢別料金や期間限定の乗り物料金は公式案内を参照してください。",
+    "stay": "新札幌周辺を拠点にすれば、開拓の村と北海道博物館を雨天や歩行時間に合わせて別日に分けられます。"
   },
   {
     "slug": "river-station",
@@ -597,7 +712,12 @@
     ],
     "photoTip": "撮影表示に従い、通路を空けて船体を斜め下から撮ると形が伝わります。",
     "extraTip": "水位や天候が不安定な日は館内を中心に回り、河川敷へは進みません。",
-    "managementSource": "https://www.ebetsu-kanko.jp/archives/sightseeing/2023.html"
+    "managementSource": "https://www.ebetsu-kanko.jp/archives/sightseeing/2023.html",
+    "category": "河川防災・資料展示施設",
+    "tagline": "治水と石狩川の外輪船を江別で見る",
+    "hours": "施設案内では9:00〜18:30。施設ごとの営業案内と休館日を参照してください。",
+    "fees": "入館無料。物販や飲食は別料金です。",
+    "stay": "JRで動くなら江別駅を拠点に歩き、他の資料館も回る日は野幌や新札幌側の宿を選べます。"
   },
   {
     "slug": "arte-piazza",
@@ -622,7 +742,12 @@
     ],
     "photoTip": "公開通路から作品と旧校舎を同じ画面に入れ、彫刻の周りの余白を残します。",
     "extraTip": "雨の日は校舎を中心に。屋外では作品周辺や芝生の利用表示を守ります。",
-    "managementSource": "https://www.city.bibai.hokkaido.jp/site/shougaikanrishisetsu/1175.html"
+    "managementSource": "https://www.city.bibai.hokkaido.jp/site/shougaikanrishisetsu/1175.html",
+    "category": "彫刻美術館",
+    "tagline": "旧校舎と芝生を往復し石の彫刻を見る",
+    "hours": "9:00〜17:00。火曜、祝日の翌日、年末年始は休館。カフェは別時間です。",
+    "fees": "観覧無料。カフェや各種体験は別料金です。",
+    "stay": "朝の光で作品を見たいなら美唄市街を拠点にし、東明の温泉も楽しむなら宿泊と移動を一緒に組めます。"
   },
   {
     "slug": "miyajima-numa",
@@ -647,7 +772,12 @@
     ],
     "photoTip": "観察地点から望遠で群れを撮ります。近づくために農道や岸へは入りません。",
     "extraTip": "双眼鏡を持参し、飛来期は鳥を驚かせないよう照明や大きな音を控えます。",
-    "managementSource": "https://www.city.bibai.hokkaido.jp/site/miyajimanuma/848.html"
+    "managementSource": "https://www.city.bibai.hokkaido.jp/site/miyajimanuma/848.html",
+    "category": "湿地・野鳥観察施設",
+    "tagline": "指定観察地点からマガンの群れを見る",
+    "hours": "センターの開館は季節別。マガンの最盛期は開館延長があります。",
+    "fees": "水鳥・湿地センターの入館は無料です。",
+    "stay": "早朝や夕方の観察には美唄または岩見沢側で宿を確保し、暗い時間帯に歩く区間が短い交通手段を選びます。"
   },
   {
     "slug": "coal-memorial-park",
@@ -672,7 +802,12 @@
     ],
     "photoTip": "広角で櫓全体を撮り、別の一枚では鉄骨の継ぎ目と斜材を望遠で切り取ります。",
     "extraTip": "遺構には立ち入らず、冬は道路や入口の通行状況を確認します。",
-    "managementSource": "https://www.japan47go.travel/ja/detail/fb2b948a-c7f4-4b1e-b099-2b42a7c53569"
+    "managementSource": "https://www.japan47go.travel/ja/detail/fb2b948a-c7f4-4b1e-b099-2b42a7c53569",
+    "category": "産業遺産・屋外公園",
+    "tagline": "赤い立坑櫓から美唄の炭鉱の規模を知る",
+    "hours": "案内上の開園期は5〜10月。積雪期の山側の道路状況も確認してください。",
+    "fees": "公開されている屋外の見学が中心。見学会へ参加する場合は主催者の条件に従います。",
+    "stay": "美唄駅周辺に泊まると、市街地の史料館と東美唄の炭鉱遺構への移動を日中にまとめられます。"
   },
   {
     "slug": "tomei-park",
@@ -697,7 +832,12 @@
     ],
     "photoTip": "並木の通路脇から花の奥行きを撮り、高台では園路と斜面の広がりを収めます。",
     "extraTip": "花期の混雑時は指定駐車場所を使い、三脚は通路を塞がないようにします。",
-    "managementSource": "https://www.ms11.or.jp/bibai/%E6%9D%B1%E6%98%8E%E5%85%AC%E5%9C%92/"
+    "managementSource": "https://www.ms11.or.jp/bibai/%E6%9D%B1%E6%98%8E%E5%85%AC%E5%9C%92/",
+    "category": "花見・展望公園",
+    "tagline": "サクラとツツジの園路から高台へ",
+    "hours": "屋外散策が中心。春の花見と催しの時期は美唄の観光案内に開花情報が掲載されます。",
+    "fees": "園内の散歩とイベントの利用条件は別です。催事に参加する場合は案内を参照してください。",
+    "stay": "花の朝を狙うなら美唄市街または東明地区に滞在し、温泉滞在の場合は公園と入口を分けて計画します。"
   },
   {
     "slug": "bibai-local-museum",
@@ -722,7 +862,12 @@
     ],
     "photoTip": "入口前の歩行スペースから建物の外観を撮り、館内は撮影表示を確認します。",
     "extraTip": "炭鉱公園と同日に行くなら、閉館時刻がある史料館を先に見学します。",
-    "managementSource": "https://www.city.bibai.hokkaido.jp/soshiki/37/1218.html"
+    "managementSource": "https://www.city.bibai.hokkaido.jp/soshiki/37/1218.html",
+    "category": "郷土史料館",
+    "tagline": "炭鉱と生活の資料を美唄駅近くで読む",
+    "hours": "9:00〜17:00。月曜休館。その他の休館日は市の開館案内を参照してください。",
+    "fees": "常設展示は高校生以上300円、小・中学生70円。常設展示を見ない場合は無料です。",
+    "stay": "JRで美唄を回る場合は駅周辺に滞在し、炭鉱遺構へ向かう日の車やタクシーを別に手配できます。"
   },
   {
     "slug": "pipa-onsen",
@@ -747,7 +892,12 @@
     ],
     "photoTip": "外観は玄関の歩行者側から。浴場と脱衣所では撮影を控えます。",
     "extraTip": "東明公園とセットなら園内の散策を先に済ませ、温泉へは別の入口から向かいます。",
-    "managementSource": "https://www.yu-rinkan.com/eigyoujikann/"
+    "managementSource": "https://www.yu-rinkan.com/eigyoujikann/",
+    "category": "温泉・宿泊施設",
+    "tagline": "東明の散策の帰りに洞窟風の露天風呂へ",
+    "hours": "日帰り入浴の受付時間と館内施設の営業時間は公式の時間表で確認できます。",
+    "fees": "日帰りは大人650円、小学生300円、幼児無料。タオル貸出や宿泊は別料金です。",
+    "stay": "東明地区をゆっくり回るなら館内宿泊、早い列車を利用するなら美唄駅側の宿が移動を組みやすい選択肢です。"
   },
   {
     "slug": "mie-lake-park",
@@ -772,7 +922,12 @@
     ],
     "photoTip": "湖岸の安全な通路から低い位置で水面と対岸を撮ります。",
     "extraTip": "設営中のテントや釣り場に近づきすぎず、散歩で使える区画を確認します。",
-    "managementSource": "https://www.town.nanporo.hokkaido.jp/facility/parks/"
+    "managementSource": "https://www.town.nanporo.hokkaido.jp/facility/parks/",
+    "category": "湖畔公園・キャンプ場",
+    "tagline": "南幌の水辺を短く歩くキャンプ場公園",
+    "hours": "キャンプは季節運用。利用期間と受付方法は南幌町の公園案内を参照してください。",
+    "fees": "キャンプの区画と利用方法ごとの料金は町の施設案内に掲載されています。",
+    "stay": "テントで泊まる場合はキャンプ利用条件を確認し、屋内泊なら南幌温泉や近隣市町の宿を選べます。"
   },
   {
     "slug": "nanporo-onsen",
@@ -797,7 +952,12 @@
     ],
     "photoTip": "施設の看板と外観は玄関側で撮影。入浴中の撮影は控えます。",
     "extraTip": "サウナを目的にする日は、日帰り入浴と利用条件や料金が別である点を確認します。",
-    "managementSource": "https://www.town.nanporo.hokkaido.jp/tourism/lodging/nanporo-hotspring/"
+    "managementSource": "https://www.town.nanporo.hokkaido.jp/tourism/lodging/nanporo-hotspring/",
+    "category": "日帰り温泉・宿泊施設",
+    "tagline": "日帰り入浴とサウナを分けて計画する南幌の温泉",
+    "hours": "日帰り棟は10:00〜22:00。ホテル棟の専用サウナは別時間です。",
+    "fees": "日帰り棟は大人750円、小学生300円、幼児無料。専用サウナは別料金です。",
+    "stay": "入浴後の移動を省くならホテル棟の宿泊プラン、翌日に江別方面へ向かうなら移動経路上の宿も選べます。"
   },
   {
     "slug": "heidi-farm",
@@ -822,7 +982,12 @@
     ],
     "photoTip": "柵の外から動物と牧草地を撮り、フラッシュは控えます。",
     "extraTip": "ふれあいはスタッフの案内に従い、餌を与えられる場所と時間を確認します。",
-    "managementSource": "https://naganuma-kanko.com/spot/27/"
+    "managementSource": "https://naganuma-kanko.com/spot/27/",
+    "category": "観光牧場",
+    "tagline": "長沼の牧草地で動物とふれあう",
+    "hours": "季節営業。4月と10月〜11月上旬は10:00〜16:00。夏期や体験の時間は観光協会の案内を参照してください。",
+    "fees": "入場有料。ふれあい体験や餌などは体験ごとに案内されています。",
+    "stay": "朝の体験を予約するなら長沼周辺、空港と組み合わせる行程なら千歳方面を拠点にできます。"
   },
   {
     "slug": "maoi-roadside-station",
@@ -847,7 +1012,12 @@
     ],
     "photoTip": "正面歩道から建物の屋根と入口を撮影。車路には立ち止まりません。",
     "extraTip": "生鮮品を買う日は帰路までの時間を考え、食事の受付を先に確認します。",
-    "managementSource": "https://naganuma-kanko.com/spot/48/"
+    "managementSource": "https://naganuma-kanko.com/spot/48/",
+    "category": "道の駅",
+    "tagline": "長沼産の品と食事を選ぶ国道沿いの休憩拠点",
+    "hours": "観光協会の案内では4〜11月は9:00〜18:00。季節・店舗別の時間は出発前に確認してください。",
+    "fees": "入館無料。食事や買い物は各店舗で支払います。",
+    "stay": "長沼の牧場や温泉も訪ねるなら町内で一泊、翌日空港へ向かうなら千歳側に滞在する行程が組めます。"
   },
   {
     "slug": "kuriyama-park",
@@ -872,7 +1042,12 @@
     ],
     "photoTip": "園路側から芝生と斜面を広く撮り、動物を撮るときは柵の外から。",
     "extraTip": "JRで往復するなら、動物園の公開時刻に加え栗山駅へ戻る時間を確保します。",
-    "managementSource": "https://www.town.kuriyama.hokkaido.jp/site/shisetsu/649.html"
+    "managementSource": "https://www.town.kuriyama.hokkaido.jp/site/shisetsu/649.html",
+    "category": "公園・動物園・キャンプ場",
+    "tagline": "丘陵の園路と動物園を一緒に巡る栗山の公園",
+    "hours": "なかよし動物園とキャンプ場は季節営業。公園施設ごとの公開日は栗山町の案内を参照してください。",
+    "fees": "なかよし動物園は入場無料。キャンプ場等の利用条件は町の案内を参照してください。",
+    "stay": "キャンプ利用なら公園の受付を確認。鉄道で巡る場合は栗山駅周辺か岩見沢に宿を取れます。"
   },
   {
     "slug": "kobayashi-brewery",
@@ -897,7 +1072,12 @@
     ],
     "photoTip": "公開通路から記念館正面の看板と入口を撮り、製造区画には立ち入りません。",
     "extraTip": "運転する人は試飲を控え、資料見学や持ち帰りの買い物を楽しめます。",
-    "managementSource": "https://www.town.kuriyama.hokkaido.jp/soshiki/53/64.html"
+    "managementSource": "https://www.town.kuriyama.hokkaido.jp/soshiki/53/64.html",
+    "category": "酒蔵・記念館",
+    "tagline": "蔵の建物と北の錦の資料をたどる",
+    "hours": "記念館は通年開館で年末年始休館。見学時間は町の施設案内を確認してください。",
+    "fees": "北の錦記念館の入館無料。商品や体験は別料金です。",
+    "stay": "購入品を携えてJRで移動するなら栗山駅周辺、翌日に岩見沢方面を回るなら岩見沢駅周辺が便利です。"
   },
   {
     "slug": "housui-winery",
@@ -922,7 +1102,12 @@
     ],
     "photoTip": "建物前の公開スペースから赤い屋根と丘を重ね、ブドウ畑の作業区域には入りません。",
     "extraTip": "冬の定休日と季節営業の売店の開店日は別に確認します。",
-    "managementSource": "https://www.housui-winery.co.jp/"
+    "managementSource": "https://www.housui-winery.co.jp/",
+    "category": "ワイナリー・直売所",
+    "tagline": "赤い屋根の直売所で岩見沢の品種を比べる",
+    "hours": "直売所は10:00〜17:00。冬期の定休日と季節売店の営業日は公式情報を参照してください。",
+    "fees": "商品の代金は銘柄と容量ごとに異なります。体験や催しは公式案内を参照してください。",
+    "stay": "試飲や購入を予定する場合は岩見沢市街に宿を取り、駅から車を運転せずに往復する手段を選べます。"
   },
   {
     "slug": "tappu-onsen",
@@ -946,6 +1131,11 @@
     ],
     "photoTip": "工事柵の外の公開通路から湖畔側の景色を撮ります。掲載写真は改修前の施設です。",
     "extraTip": "休館中は入浴と宿泊ができないため、再開予定を公式のお知らせで確認します。",
-    "managementSource": "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00003114.html"
+    "managementSource": "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00003114.html",
+    "category": "温泉・宿泊施設",
+    "tagline": "しのつ湖畔の温泉拠点と改修期間中の歩き方",
+    "hours": "大規模改修に伴い休館中。入浴・宿泊の再開予定は施設のお知らせに掲載されます。",
+    "fees": "休館期間中は入浴券と宿泊の利用はできません。再開後の料金は施設の案内を参照してください。",
+    "stay": "改修中は村内の営業宿泊施設や、岩見沢・当別の温泉施設と組み合わせると入浴時間を確保できます。"
   }
 ]
